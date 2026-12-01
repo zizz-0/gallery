@@ -9,6 +9,7 @@
     "start": "next start",
     "lint": "next lint",
     "reorder-photos": "node src/reorderJson.js",
+    "generate-thumbnails": "node src/generateThumbnails.js",
     "predeploy": "npm run build",
     "deploy": "gh-pages -d out"
   },
@@ -17,7 +18,8 @@
     "fs-extra": "^11.3.0",
     "next": "15.3.5",
     "react": "^19.0.0",
-    "react-dom": "^19.0.0"
+    "react-dom": "^19.0.0",
+    "sharp": "0.34.3"
   },
   "devDependencies": {
     "@tailwindcss/postcss": "^4",
