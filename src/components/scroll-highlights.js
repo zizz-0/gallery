@@ -14,10 +14,10 @@ export default function ScrollHighlights({ photos }) {
             "
           >
             <img
-            src={photo.displayUrl || photo.fullSizeUrl}
+            src={photo.fullSizeUrl}
             alt={photo.caption}
             className={`w-full h-full border-solid border-2 border-white ${
-                photo.fullSizeUrl.startsWith("images/prom") || photo.fullSizeUrl.startsWith("images/letchworth")
+                photo.originalUrl?.startsWith("images/prom") || photo.originalUrl?.startsWith("images/letchworth")
                   ? "object-cover object-top"
                   : "object-cover"
               }`}

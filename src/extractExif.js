@@ -1,17 +1,12 @@
 const { ExifTool } = require("exiftool-vendored");
 const { readdir, readJson, writeJson } = require("fs-extra");
 const path = require("path");
-const { stat, unlink } = require("fs/promises");
-const { existsSync } = require("fs");
+const { stat } = require("fs/promises");
 const readline = require("readline");
-const createThumbnail = require("./createThumbnail");
-const createDisplayWebP = require("./createDisplayWebP");
 
 const exiftool = new ExifTool();
 
 const imagesDir = path.join(__dirname, "..", "public", "images");
-const thumbnailsDir = path.join(imagesDir, "thumbnails");
-const displayImagesDir = path.join(imagesDir, "fullsize-webp");
 const outputFile = path.join(__dirname, "data", "photos.json");
 
 const rl = readline.createInterface({
@@ -43,6 +38,7 @@ function formatExifDate(dateInput) {
   try {
     existingPhotos = await readJson(outputFile);
   } catch (err) {
+    if (err.code !== "ENOENT") throw err;
     console.log("No existing photos.json found. Creating a new one.");
   }
 
@@ -69,56 +65,35 @@ function formatExifDate(dateInput) {
     const height = metadata.ImageHeight || metadata.ExifImageHeight;
     const orientation = width > height ? "landscape" : "portrait";
 
-    const fullSizeUrl = `images/${file}`;
-
-    if (fullSizeUrl == `images/me.jpg`) continue;
-    if (fullSizeUrl == `images/me1.JPG`) continue;
-    if (fullSizeUrl == `images/me2.JPG`) continue;
-    if (fullSizeUrl == `images/me3.JPG`) continue;
-    if (fullSizeUrl == `images/danger_sign.jpg`) continue;
-
+    const originalUrl = `images/${file}`;
     const displayFilename = `${path.parse(file).name}.webp`;
-    await createDisplayWebP(
-      filePath,
-      path.join(displayImagesDir, displayFilename)
-    );
-    const displayUrl = `/images/fullsize-webp/${displayFilename}`;
+    const fullSizeUrl = `/images/fullsize-webp/${displayFilename}`;
 
-    const existingIndex = photoData.findIndex((p) => p.fullSizeUrl === fullSizeUrl);
+    if (originalUrl == `images/me.jpg`) continue;
+    if (originalUrl == `images/me1.JPG`) continue;
+    if (originalUrl == `images/me2.JPG`) continue;
+    if (originalUrl == `images/me3.JPG`) continue;
+    if (originalUrl == `images/danger_sign.jpg`) continue;
+
+    const existingIndex = photoData.findIndex(
+      (photo) =>
+        (photo.originalUrl || photo.fullSizeUrl)?.replace(/^\/+/, "") === originalUrl
+    );
     const sourceThumbnailName =
       existingIndex >= 0 && photoData[existingIndex].thumbnailUrl
         ? path.basename(photoData[existingIndex].thumbnailUrl)
         : file;
     const thumbnailBaseName = path.parse(sourceThumbnailName).name;
     const thumbnailFilename = `${thumbnailBaseName}.webp`;
-    const thumbnailPath = path.join(thumbnailsDir, thumbnailFilename);
-    const legacyCandidates = [
-      ...(path.extname(sourceThumbnailName).toLowerCase() === ".webp"
-        ? []
-        : [sourceThumbnailName]),
-      `${thumbnailBaseName}.jpg`,
-      `${thumbnailBaseName}.jpeg`,
-      `${thumbnailBaseName}.png`,
-    ];
-    const legacyThumbnailPath = legacyCandidates
-      .map((name) => path.join(thumbnailsDir, name))
-      .find((candidate) => existsSync(candidate));
-
-    if (legacyThumbnailPath) {
-      await createThumbnail(legacyThumbnailPath, thumbnailPath);
-      if (legacyThumbnailPath !== thumbnailPath) {
-        await unlink(legacyThumbnailPath);
-      }
-    } else if (!existsSync(thumbnailPath)) {
-      await createThumbnail(filePath, thumbnailPath);
-    }
     const thumbnailUrl = `/images/thumbnails/${thumbnailFilename}`;
 
     if (existingIndex >= 0) {
+      const existingPhoto = { ...photoData[existingIndex] };
+      delete existingPhoto.displayUrl;
       photoData[existingIndex] = {
-        ...photoData[existingIndex],
+        ...existingPhoto,
+        originalUrl,
         fullSizeUrl,
-        displayUrl,
         thumbnailUrl,
         date: formattedDate || photoData[existingIndex].date,
         camera: metadata.Model || photoData[existingIndex].camera || "",
@@ -146,8 +121,8 @@ function formatExifDate(dateInput) {
 
     const newPhoto = {
       id: nextId++,
+      originalUrl,
       fullSizeUrl,
-      displayUrl,
       thumbnailUrl,
       location: location,
       date: formattedDate,

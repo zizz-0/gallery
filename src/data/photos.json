@@ -1,7 +1,7 @@
 [
   {
     "id": 1,
-    "fullSizeUrl": "images/richie-ellie.jpg",
+    "fullSizeUrl": "/images/fullsize-webp/richie-ellie.webp",
     "thumbnailUrl": "/images/thumbnails/richie-ellie.webp",
     "caption": "",
     "camera": "Canon EOS R50",
@@ -19,11 +19,11 @@
     ],
     "width": 1024,
     "height": 683,
-    "displayUrl": "/images/fullsize-webp/richie-ellie.webp"
+    "originalUrl": "images/richie-ellie.jpg"
   },
   {
     "id": 2,
-    "fullSizeUrl": "images/richie.jpg",
+    "fullSizeUrl": "/images/fullsize-webp/richie.webp",
     "thumbnailUrl": "/images/thumbnails/richie.webp",
     "caption": "",
     "camera": "Canon EOS R50",
@@ -41,11 +41,11 @@
     ],
     "width": 683,
     "height": 1024,
-    "displayUrl": "/images/fullsize-webp/richie.webp"
+    "originalUrl": "images/richie.jpg"
   },
   {
     "id": 3,
-    "fullSizeUrl": "images/eagle1.jpg",
+    "fullSizeUrl": "/images/fullsize-webp/eagle1.webp",
     "thumbnailUrl": "/images/thumbnails/eagle1.webp",
     "caption": "Juvenile Bald Eagle",
     "camera": "Canon EOS R50",
@@ -63,11 +63,11 @@
     ],
     "width": 683,
     "height": 1024,
-    "displayUrl": "/images/fullsize-webp/eagle1.webp"
+    "originalUrl": "images/eagle1.jpg"
   },
   {
     "id": 4,
-    "fullSizeUrl": "images/eagle2.jpg",
+    "fullSizeUrl": "/images/fullsize-webp/eagle2.webp",
     "thumbnailUrl": "/images/thumbnails/eagle2.webp",
     "caption": "Juvenile Bald Eagle",
     "camera": "Canon EOS R50",
@@ -85,11 +85,11 @@
     ],
     "width": 594,
     "height": 907,
-    "displayUrl": "/images/fullsize-webp/eagle2.webp"
+    "originalUrl": "images/eagle2.jpg"
   },
   {
     "id": 5,
-    "fullSizeUrl": "images/chickadee3.jpg",
+    "fullSizeUrl": "/images/fullsize-webp/chickadee3.webp",
     "thumbnailUrl": "/images/thumbnails/chickadee3.webp",
     "caption": "Chickadee on top of a fairy house",
     "camera": "Canon EOS R50",
@@ -107,11 +107,11 @@
     ],
     "width": 683,
     "height": 1024,
-    "displayUrl": "/images/fullsize-webp/chickadee3.webp"
+    "originalUrl": "images/chickadee3.jpg"
   },
   {
     "id": 6,
-    "fullSizeUrl": "images/chickadee4.jpg",
+    "fullSizeUrl": "/images/fullsize-webp/chickadee4.webp",
     "thumbnailUrl": "/images/thumbnails/chickadee4.webp",
     "caption": "Chickadee perched on a branch",
     "camera": "Canon EOS R50",
@@ -129,11 +129,11 @@
     ],
     "width": 1024,
     "height": 683,
-    "displayUrl": "/images/fullsize-webp/chickadee4.webp"
+    "originalUrl": "images/chickadee4.jpg"
   },
   {
     "id": 7,
-    "fullSizeUrl": "images/trail-map.jpg",
+    "fullSizeUrl": "/images/fullsize-webp/trail-map.webp",
     "thumbnailUrl": "/images/thumbnails/trail-map.webp",
     "caption": "Trailhead",
     "camera": "Canon EOS R50",
@@ -151,11 +151,11 @@
     ],
     "width": 1024,
     "height": 683,
-    "displayUrl": "/images/fullsize-webp/trail-map.webp"
+    "originalUrl": "images/trail-map.jpg"
   },
   {
     "id": 8,
-    "fullSizeUrl": "images/trailhead1.jpg",
+    "fullSizeUrl": "/images/fullsize-webp/trailhead1.webp",
     "thumbnailUrl": "/images/thumbnails/trailhead1.webp",
     "caption": "Two hikers at a trailhead",
     "camera": "Canon EOS R50",
@@ -174,11 +174,11 @@
     ],
     "width": 683,
     "height": 1024,
-    "displayUrl": "/images/fullsize-webp/trailhead1.webp"
+    "originalUrl": "images/trailhead1.jpg"
   },
   {
     "id": 9,
-    "fullSizeUrl": "images/fairy-house.jpg",
+    "fullSizeUrl": "/images/fullsize-webp/fairy-house.webp",
     "thumbnailUrl": "/images/thumbnails/fairy-house.webp",
     "caption": "Fairy houses in the trees",
     "camera": "Canon EOS R50",
@@ -196,11 +196,11 @@
     ],
     "width": 1024,
     "height": 683,
-    "displayUrl": "/images/fullsize-webp/fairy-house.webp"
+    "originalUrl": "images/fairy-house.jpg"
   },
   {
     "id": 10,
-    "fullSizeUrl": "images/cardinal.jpg",
+    "fullSizeUrl": "/images/fullsize-webp/cardinal.webp",
     "thumbnailUrl": "/images/thumbnails/cardinal.webp",
     "caption": "Cardinal perched on a branch",
     "camera": "Canon EOS R50",
@@ -218,11 +218,11 @@
     ],
     "width": 683,
     "height": 1024,
-    "displayUrl": "/images/fullsize-webp/cardinal.webp"
+    "originalUrl": "images/cardinal.jpg"
   },
   {
     "id": 11,
-    "fullSizeUrl": "images/evan-amber1.jpg",
+    "fullSizeUrl": "/images/fullsize-webp/evan-amber1.webp",
     "thumbnailUrl": "/images/thumbnails/evan-amber1.webp",
     "caption": "Two college graduates holding diplomas",
     "camera": "Canon EOS R50",
@@ -240,11 +240,11 @@
     ],
     "width": 6000,
     "height": 4000,
-    "displayUrl": "/images/fullsize-webp/evan-amber1.webp"
+    "originalUrl": "images/evan-amber1.jpg"
   },
   {
     "id": 12,
-    "fullSizeUrl": "images/evan-amber2.jpg",
+    "fullSizeUrl": "/images/fullsize-webp/evan-amber2.webp",
     "thumbnailUrl": "/images/thumbnails/evan-amber2.webp",
     "caption": "Two college graduates holding caps",
     "camera": "Canon EOS R50",
@@ -262,11 +262,11 @@
     ],
     "width": 3159,
     "height": 4739,
-    "displayUrl": "/images/fullsize-webp/evan-amber2.webp"
+    "originalUrl": "images/evan-amber2.jpg"
   },
   {
     "id": 13,
-    "fullSizeUrl": "images/rebecca-amber.jpg",
+    "fullSizeUrl": "/images/fullsize-webp/rebecca-amber.webp",
     "thumbnailUrl": "/images/thumbnails/rebecca-amber.webp",
     "caption": "College graduate with friend",
     "camera": "Canon EOS R50",
@@ -284,11 +284,11 @@
     ],
     "width": 683,
     "height": 1024,
-    "displayUrl": "/images/fullsize-webp/rebecca-amber.webp"
+    "originalUrl": "images/rebecca-amber.jpg"
   },
   {
     "id": 14,
-    "fullSizeUrl": "images/rebecca-amber-2.jpg",
+    "fullSizeUrl": "/images/fullsize-webp/rebecca-amber-2.webp",
     "thumbnailUrl": "/images/thumbnails/rebecca-amber-2.webp",
     "caption": "College graduate with friend",
     "camera": "Canon EOS R50",
@@ -306,11 +306,11 @@
     ],
     "width": 683,
     "height": 1024,
-    "displayUrl": "/images/fullsize-webp/rebecca-amber-2.webp"
+    "originalUrl": "images/rebecca-amber-2.jpg"
   },
   {
     "id": 15,
-    "fullSizeUrl": "images/woodpecker.jpg",
+    "fullSizeUrl": "/images/fullsize-webp/woodpecker.webp",
     "thumbnailUrl": "/images/thumbnails/woodpecker.webp",
     "location": "Mendon Ponds Park, NY",
     "date": "Aug 31, 2025",
@@ -329,11 +329,11 @@
       1,
       3
     ],
-    "displayUrl": "/images/fullsize-webp/woodpecker.webp"
+    "originalUrl": "images/woodpecker.jpg"
   },
   {
     "id": 16,
-    "fullSizeUrl": "images/vines.jpg",
+    "fullSizeUrl": "/images/fullsize-webp/vines.webp",
     "thumbnailUrl": "/images/thumbnails/vines.webp",
     "location": "Mendon Ponds Park, NY",
     "date": "Aug 31, 2025",
@@ -351,11 +351,11 @@
     "category": [
       3
     ],
-    "displayUrl": "/images/fullsize-webp/vines.webp"
+    "originalUrl": "images/vines.jpg"
   },
   {
     "id": 17,
-    "fullSizeUrl": "images/fall-trees.jpg",
+    "fullSizeUrl": "/images/fullsize-webp/fall-trees.webp",
     "thumbnailUrl": "/images/thumbnails/fall-trees.webp",
     "location": "Rochester Institute of Technology, NY",
     "date": "Sep 29, 2025",
@@ -373,11 +373,11 @@
     "category": [
       3
     ],
-    "displayUrl": "/images/fullsize-webp/fall-trees.webp"
+    "originalUrl": "images/fall-trees.jpg"
   },
   {
     "id": 18,
-    "fullSizeUrl": "images/forest-path.jpg",
+    "fullSizeUrl": "/images/fullsize-webp/forest-path.webp",
     "thumbnailUrl": "/images/thumbnails/forest-path.webp",
     "location": "Rochester Institute of Technology, NY",
     "date": "Sep 29, 2025",
@@ -395,11 +395,11 @@
     "category": [
       3
     ],
-    "displayUrl": "/images/fullsize-webp/forest-path.webp"
+    "originalUrl": "images/forest-path.jpg"
   },
   {
     "id": 19,
-    "fullSizeUrl": "images/hill.jpg",
+    "fullSizeUrl": "/images/fullsize-webp/hill.webp",
     "thumbnailUrl": "/images/thumbnails/hill.webp",
     "location": "Rochester Institute of Technology, NY",
     "date": "Sep 29, 2025",
@@ -417,11 +417,11 @@
     "category": [
       3
     ],
-    "displayUrl": "/images/fullsize-webp/hill.webp"
+    "originalUrl": "images/hill.jpg"
   },
   {
     "id": 20,
-    "fullSizeUrl": "images/leaves.jpg",
+    "fullSizeUrl": "/images/fullsize-webp/leaves.webp",
     "thumbnailUrl": "/images/thumbnails/leaves.webp",
     "location": "Rochester Institute of Technology, NY",
     "date": "Sep 29, 2025",
@@ -439,11 +439,11 @@
     "category": [
       3
     ],
-    "displayUrl": "/images/fullsize-webp/leaves.webp"
+    "originalUrl": "images/leaves.jpg"
   },
   {
     "id": 21,
-    "fullSizeUrl": "images/jetski.jpg",
+    "fullSizeUrl": "/images/fullsize-webp/jetski.webp",
     "thumbnailUrl": "/images/thumbnails/jetski.webp",
     "location": "Marco Island, FL",
     "date": "Nov 8, 2025",
@@ -461,11 +461,11 @@
     "category": [
       3
     ],
-    "displayUrl": "/images/fullsize-webp/jetski.webp"
+    "originalUrl": "images/jetski.jpg"
   },
   {
     "id": 22,
-    "fullSizeUrl": "images/letchworth-dana.jpg",
+    "fullSizeUrl": "/images/fullsize-webp/letchworth-dana.webp",
     "thumbnailUrl": "/images/thumbnails/letchworth-dana.webp",
     "location": "Letchworth State Park, NY",
     "date": "Dec 14, 2025",
@@ -483,11 +483,11 @@
     "category": [
       2
     ],
-    "displayUrl": "/images/fullsize-webp/letchworth-dana.webp"
+    "originalUrl": "images/letchworth-dana.jpg"
   },
   {
     "id": 23,
-    "fullSizeUrl": "images/letchworth-richie.jpg",
+    "fullSizeUrl": "/images/fullsize-webp/letchworth-richie.webp",
     "thumbnailUrl": "/images/thumbnails/letchworth-richie.webp",
     "location": "Letchworth State Park, NY",
     "date": "Dec 14, 2025",
@@ -506,11 +506,11 @@
       2,
       3
     ],
-    "displayUrl": "/images/fullsize-webp/letchworth-richie.webp"
+    "originalUrl": "images/letchworth-richie.jpg"
   },
   {
     "id": 24,
-    "fullSizeUrl": "images/prom-cropped-date.jpg",
+    "fullSizeUrl": "/images/fullsize-webp/prom-cropped-date.webp",
     "thumbnailUrl": "/images/thumbnails/prom-cropped-date.webp",
     "location": "Sparta, NJ",
     "date": "Apr 22, 2026",
@@ -528,11 +528,11 @@
     "category": [
       2
     ],
-    "displayUrl": "/images/fullsize-webp/prom-cropped-date.webp"
+    "originalUrl": "images/prom-cropped-date.jpg"
   },
   {
     "id": 25,
-    "fullSizeUrl": "images/prom-date.jpg",
+    "fullSizeUrl": "/images/fullsize-webp/prom-date.webp",
     "thumbnailUrl": "/images/thumbnails/prom-date.webp",
     "location": "Sparta, NJ",
     "date": "Apr 22, 2026",
@@ -550,11 +550,11 @@
     "category": [
       2
     ],
-    "displayUrl": "/images/fullsize-webp/prom-date.webp"
+    "originalUrl": "images/prom-date.jpg"
   },
   {
     "id": 26,
-    "fullSizeUrl": "images/prom-full-dress.jpg",
+    "fullSizeUrl": "/images/fullsize-webp/prom-full-dress.webp",
     "thumbnailUrl": "/images/thumbnails/prom-full-dress.webp",
     "location": "Sparta, NJ",
     "date": "Apr 22, 2026",
@@ -572,11 +572,11 @@
     "category": [
       2
     ],
-    "displayUrl": "/images/fullsize-webp/prom-full-dress.webp"
+    "originalUrl": "images/prom-full-dress.jpg"
   },
   {
     "id": 27,
-    "fullSizeUrl": "images/prom-portrait.jpg",
+    "fullSizeUrl": "/images/fullsize-webp/prom-portrait.webp",
     "thumbnailUrl": "/images/thumbnails/prom-portrait.webp",
     "location": "Sparta, NJ",
     "date": "Apr 22, 2026",
@@ -594,11 +594,11 @@
     "category": [
       2
     ],
-    "displayUrl": "/images/fullsize-webp/prom-portrait.webp"
+    "originalUrl": "images/prom-portrait.jpg"
   },
   {
     "id": 28,
-    "fullSizeUrl": "images/grad-cap-backward.jpg",
+    "fullSizeUrl": "/images/fullsize-webp/grad-cap-backward.webp",
     "thumbnailUrl": "/images/thumbnails/grad-cap-backward.webp",
     "location": "Stanhope, NJ",
     "date": "May 17, 2026",
@@ -616,11 +616,11 @@
     "category": [
       2
     ],
-    "displayUrl": "/images/fullsize-webp/grad-cap-backward.webp"
+    "originalUrl": "images/grad-cap-backward.jpg"
   },
   {
     "id": 29,
-    "fullSizeUrl": "images/grad-cap-toss.jpg",
+    "fullSizeUrl": "/images/fullsize-webp/grad-cap-toss.webp",
     "thumbnailUrl": "/images/thumbnails/grad-cap-toss.webp",
     "location": "Stanhope, NJ",
     "date": "May 17, 2026",
@@ -638,11 +638,11 @@
     "category": [
       2
     ],
-    "displayUrl": "/images/fullsize-webp/grad-cap-toss.webp"
+    "originalUrl": "images/grad-cap-toss.jpg"
   },
   {
     "id": 30,
-    "fullSizeUrl": "images/grad-crouch.jpg",
+    "fullSizeUrl": "/images/fullsize-webp/grad-crouch.webp",
     "thumbnailUrl": "/images/thumbnails/grad-crouch.webp",
     "location": "Stanhope, NJ",
     "date": "May 17, 2026",
@@ -660,11 +660,11 @@
     "category": [
       2
     ],
-    "displayUrl": "/images/fullsize-webp/grad-crouch.webp"
+    "originalUrl": "images/grad-crouch.jpg"
   },
   {
     "id": 31,
-    "fullSizeUrl": "images/grad-off-shoulder.jpg",
+    "fullSizeUrl": "/images/fullsize-webp/grad-off-shoulder.webp",
     "thumbnailUrl": "/images/thumbnails/grad-off-shoulder.webp",
     "location": "Stanhope, NJ",
     "date": "May 17, 2026",
@@ -682,11 +682,11 @@
     "category": [
       2
     ],
-    "displayUrl": "/images/fullsize-webp/grad-off-shoulder.webp"
+    "originalUrl": "images/grad-off-shoulder.jpg"
   },
   {
     "id": 32,
-    "fullSizeUrl": "images/grad-tree.jpg",
+    "fullSizeUrl": "/images/fullsize-webp/grad-tree.webp",
     "thumbnailUrl": "/images/thumbnails/grad-tree.webp",
     "location": "Stanhope, NJ",
     "date": "May 17, 2026",
@@ -704,11 +704,11 @@
     "category": [
       2
     ],
-    "displayUrl": "/images/fullsize-webp/grad-tree.webp"
+    "originalUrl": "images/grad-tree.jpg"
   },
   {
     "id": 33,
-    "fullSizeUrl": "images/quinnipiac.jpg",
+    "fullSizeUrl": "/images/fullsize-webp/quinnipiac.webp",
     "thumbnailUrl": "/images/thumbnails/quinnipiac.webp",
     "location": "Stanhope, NJ",
     "date": "May 17, 2026",
@@ -726,11 +726,11 @@
     "category": [
       2
     ],
-    "displayUrl": "/images/fullsize-webp/quinnipiac.webp"
+    "originalUrl": "images/quinnipiac.jpg"
   },
   {
     "id": 34,
-    "fullSizeUrl": "images/mia-playground-1.jpg",
+    "fullSizeUrl": "/images/fullsize-webp/mia-playground-1.webp",
     "thumbnailUrl": "/images/thumbnails/mia-playground-1.webp",
     "location": "Stanhope, NJ",
     "date": "May 17, 2026",
@@ -748,11 +748,11 @@
     "category": [
       2
     ],
-    "displayUrl": "/images/fullsize-webp/mia-playground-1.webp"
+    "originalUrl": "images/mia-playground-1.jpg"
   },
   {
     "id": 35,
-    "fullSizeUrl": "images/mia-playground-2.jpg",
+    "fullSizeUrl": "/images/fullsize-webp/mia-playground-2.webp",
     "thumbnailUrl": "/images/thumbnails/mia-playground-2.webp",
     "location": "Stanhope, NJ",
     "date": "May 17, 2026",
@@ -770,11 +770,11 @@
     "category": [
       2
     ],
-    "displayUrl": "/images/fullsize-webp/mia-playground-2.webp"
+    "originalUrl": "images/mia-playground-2.jpg"
   },
   {
     "id": 36,
-    "fullSizeUrl": "images/end-school-zone.jpg",
+    "fullSizeUrl": "/images/fullsize-webp/end-school-zone.webp",
     "thumbnailUrl": "/images/thumbnails/end-school-zone.webp",
     "location": "Stanhope, NJ",
     "date": "June 5, 2026",
@@ -792,11 +792,11 @@
     "category": [
       2
     ],
-    "displayUrl": "/images/fullsize-webp/end-school-zone.webp"
+    "originalUrl": "images/end-school-zone.jpg"
   },
   {
     "id": 37,
-    "fullSizeUrl": "images/swallow_1.jpg",
+    "fullSizeUrl": "/images/fullsize-webp/swallow_1.webp",
     "thumbnailUrl": "/images/thumbnails/swallow_1.webp",
     "location": "Turning Point Park, NY",
     "date": "June 27, 2026",
@@ -814,11 +814,11 @@
     "category": [
       1
     ],
-    "displayUrl": "/images/fullsize-webp/swallow_1.webp"
+    "originalUrl": "images/swallow_1.jpg"
   },
   {
     "id": 38,
-    "fullSizeUrl": "images/swallow_2.jpg",
+    "fullSizeUrl": "/images/fullsize-webp/swallow_2.webp",
     "thumbnailUrl": "/images/thumbnails/swallow_2.webp",
     "location": "Turning Point Park, NY",
     "date": "June 27, 2026",
@@ -836,11 +836,11 @@
     "category": [
       1
     ],
-    "displayUrl": "/images/fullsize-webp/swallow_2.webp"
+    "originalUrl": "images/swallow_2.jpg"
   },
   {
     "id": 39,
-    "fullSizeUrl": "images/walking_trail.jpg",
+    "fullSizeUrl": "/images/fullsize-webp/walking_trail.webp",
     "thumbnailUrl": "/images/thumbnails/walking_trail.webp",
     "location": "Turning Point Park, NY",
     "date": "June 27, 2026",
@@ -859,11 +859,11 @@
       2,
       3
     ],
-    "displayUrl": "/images/fullsize-webp/walking_trail.webp"
+    "originalUrl": "images/walking_trail.jpg"
   },
   {
     "id": 40,
-    "fullSizeUrl": "images/glen_waterfall.jpg",
+    "fullSizeUrl": "/images/fullsize-webp/glen_waterfall.webp",
     "thumbnailUrl": "/images/thumbnails/glen_waterfall.webp",
     "location": "Watkins Glen State Park, NY",
     "date": "June 28, 2026",
@@ -881,11 +881,11 @@
     "category": [
       3
     ],
-    "displayUrl": "/images/fullsize-webp/glen_waterfall.webp"
+    "originalUrl": "images/glen_waterfall.jpg"
   },
   {
     "id": 41,
-    "fullSizeUrl": "images/richie_glen.jpg",
+    "fullSizeUrl": "/images/fullsize-webp/richie_glen.webp",
     "thumbnailUrl": "/images/thumbnails/richie_glen.webp",
     "location": "Watkins Glen State Park, NY",
     "date": "June 28, 2026",
@@ -904,11 +904,11 @@
       2,
       3
     ],
-    "displayUrl": "/images/fullsize-webp/richie_glen.webp"
+    "originalUrl": "images/richie_glen.jpg"
   },
   {
     "id": 42,
-    "fullSizeUrl": "images/waterfall_bridge.jpg",
+    "fullSizeUrl": "/images/fullsize-webp/waterfall_bridge.webp",
     "thumbnailUrl": "/images/thumbnails/waterfall_bridge.webp",
     "location": "Watkins Glen State Park, NY",
     "date": "June 28, 2026",
@@ -926,11 +926,11 @@
     "category": [
       3
     ],
-    "displayUrl": "/images/fullsize-webp/waterfall_bridge.webp"
+    "originalUrl": "images/waterfall_bridge.jpg"
   },
   {
     "id": 43,
-    "fullSizeUrl": "images/aidan-tree.jpg",
+    "fullSizeUrl": "/images/fullsize-webp/aidan-tree.webp",
     "thumbnailUrl": "/images/thumbnails/aidan-tree.webp",
     "location": "Eternal Flame Falls, NY",
     "date": "Sep 7, 2026",
@@ -948,11 +948,11 @@
     "category": [
       2
     ],
-    "displayUrl": "/images/fullsize-webp/aidan-tree.webp"
+    "originalUrl": "images/aidan-tree.jpg"
   },
   {
     "id": 44,
-    "fullSizeUrl": "images/zoe-tree.jpg",
+    "fullSizeUrl": "/images/fullsize-webp/zoe-tree.webp",
     "thumbnailUrl": "/images/thumbnails/zoe-tree.webp",
     "location": "Eternal Flame Falls, NY",
     "date": "Sep 7, 2026",
@@ -970,11 +970,11 @@
     "category": [
       2
     ],
-    "displayUrl": "/images/fullsize-webp/zoe-tree.webp"
+    "originalUrl": "images/zoe-tree.jpg"
   },
   {
     "id": 45,
-    "fullSizeUrl": "images/allison-stairs.jpg",
+    "fullSizeUrl": "/images/fullsize-webp/allison-stairs.webp",
     "thumbnailUrl": "/images/thumbnails/allison-stairs.webp",
     "location": "Letchworth State Park, NY",
     "date": "Sep 12, 2026",
@@ -992,11 +992,11 @@
     "category": [
       2
     ],
-    "displayUrl": "/images/fullsize-webp/allison-stairs.webp"
+    "originalUrl": "images/allison-stairs.jpg"
   },
   {
     "id": 46,
-    "fullSizeUrl": "images/family-portrait.jpg",
+    "fullSizeUrl": "/images/fullsize-webp/family-portrait.webp",
     "thumbnailUrl": "/images/thumbnails/family-portrait.webp",
     "location": "Letchworth State Park, NY",
     "date": "Sep 12, 2026",
@@ -1014,11 +1014,11 @@
     "category": [
       2
     ],
-    "displayUrl": "/images/fullsize-webp/family-portrait.webp"
+    "originalUrl": "images/family-portrait.jpg"
   },
   {
     "id": 47,
-    "fullSizeUrl": "images/lightpost.jpg",
+    "fullSizeUrl": "/images/fullsize-webp/lightpost.webp",
     "thumbnailUrl": "/images/thumbnails/lightpost.webp",
     "location": "Letchworth State Park, NY",
     "date": "Sep 12, 2026",
@@ -1036,11 +1036,11 @@
     "category": [
       2
     ],
-    "displayUrl": "/images/fullsize-webp/lightpost.webp"
+    "originalUrl": "images/lightpost.jpg"
   },
   {
     "id": 48,
-    "fullSizeUrl": "images/railing.jpg",
+    "fullSizeUrl": "/images/fullsize-webp/railing.webp",
     "thumbnailUrl": "/images/thumbnails/railing.webp",
     "location": "Letchworth State Park, NY",
     "date": "Sep 12, 2026",
@@ -1058,11 +1058,11 @@
     "category": [
       2
     ],
-    "displayUrl": "/images/fullsize-webp/railing.webp"
+    "originalUrl": "images/railing.jpg"
   },
   {
     "id": 49,
-    "fullSizeUrl": "images/tyler-cam.jpg",
+    "fullSizeUrl": "/images/fullsize-webp/tyler-cam.webp",
     "thumbnailUrl": "/images/thumbnails/tyler-cam.webp",
     "location": "Letchworth State Park, NY",
     "date": "Sep 12, 2026",
@@ -1080,11 +1080,11 @@
     "category": [
       2
     ],
-    "displayUrl": "/images/fullsize-webp/tyler-cam.webp"
+    "originalUrl": "images/tyler-cam.jpg"
   },
   {
     "id": 50,
-    "fullSizeUrl": "images/evan-amber-picnic-table.jpg",
+    "fullSizeUrl": "/images/fullsize-webp/evan-amber-picnic-table.webp",
     "thumbnailUrl": "/images/thumbnails/evan-amber-picnic-table.webp",
     "location": "Mendon Ponds Park, NY",
     "date": "Oct 18, 2026",
@@ -1102,11 +1102,11 @@
     "category": [
       2
     ],
-    "displayUrl": "/images/fullsize-webp/evan-amber-picnic-table.webp"
+    "originalUrl": "images/evan-amber-picnic-table.jpg"
   },
   {
     "id": 51,
-    "fullSizeUrl": "images/evan-amber-posed.jpg",
+    "fullSizeUrl": "/images/fullsize-webp/evan-amber-posed.webp",
     "thumbnailUrl": "/images/thumbnails/evan-amber-posed.webp",
     "location": "Mendon Ponds Park, NY",
     "date": "Oct 18, 2026",
@@ -1124,11 +1124,11 @@
     "category": [
       2
     ],
-    "displayUrl": "/images/fullsize-webp/evan-amber-posed.webp"
+    "originalUrl": "images/evan-amber-posed.jpg"
   },
   {
     "id": 52,
-    "fullSizeUrl": "images/evan-amber-sitting-down.jpg",
+    "fullSizeUrl": "/images/fullsize-webp/evan-amber-sitting-down.webp",
     "thumbnailUrl": "/images/thumbnails/evan-amber-sitting-down.webp",
     "location": "Mendon Ponds Park, NY",
     "date": "Oct 18, 2026",
@@ -1146,11 +1146,11 @@
     "category": [
       2
     ],
-    "displayUrl": "/images/fullsize-webp/evan-amber-sitting-down.webp"
+    "originalUrl": "images/evan-amber-sitting-down.jpg"
   },
   {
     "id": 53,
-    "fullSizeUrl": "images/evan-amber-picnic-2.jpg",
+    "fullSizeUrl": "/images/fullsize-webp/evan-amber-picnic-2.webp",
     "thumbnailUrl": "/images/thumbnails/evan-amber-picnic-2.webp",
     "location": "Mendon Ponds Park, NY",
     "date": "Oct 18, 2026",
@@ -1168,11 +1168,11 @@
     "category": [
       2
     ],
-    "displayUrl": "/images/fullsize-webp/evan-amber-picnic-2.webp"
+    "originalUrl": "images/evan-amber-picnic-2.jpg"
   },
   {
     "id": 54,
-    "fullSizeUrl": "images/evan-amber-dance.jpg",
+    "fullSizeUrl": "/images/fullsize-webp/evan-amber-dance.webp",
     "thumbnailUrl": "/images/thumbnails/evan-amber-dance.webp",
     "location": "Mendon Ponds Park, NY",
     "date": "Oct 18, 2026",
@@ -1190,11 +1190,11 @@
     "category": [
       2
     ],
-    "displayUrl": "/images/fullsize-webp/evan-amber-dance.webp"
+    "originalUrl": "images/evan-amber-dance.jpg"
   },
   {
     "id": 55,
-    "fullSizeUrl": "images/evan-amber-laugh.jpg",
+    "fullSizeUrl": "/images/fullsize-webp/evan-amber-laugh.webp",
     "thumbnailUrl": "/images/thumbnails/evan-amber-laugh.webp",
     "location": "Mendon Ponds Park, NY",
     "date": "Oct 18, 2026",
@@ -1212,11 +1212,11 @@
     "category": [
       2
     ],
-    "displayUrl": "/images/fullsize-webp/evan-amber-laugh.webp"
+    "originalUrl": "images/evan-amber-laugh.jpg"
   },
   {
     "id": 56,
-    "fullSizeUrl": "images/aidan-facing-resevoir.jpg",
+    "fullSizeUrl": "/images/fullsize-webp/aidan-facing-resevoir.webp",
     "thumbnailUrl": "/images/thumbnails/aidan-facing-resevoir.webp",
     "location": "West Dover, VT",
     "date": "Oct 24, 2026",
@@ -1234,11 +1234,11 @@
     "category": [
       2
     ],
-    "displayUrl": "/images/fullsize-webp/aidan-facing-resevoir.webp"
+    "originalUrl": "images/aidan-facing-resevoir.jpg"
   },
   {
     "id": 57,
-    "fullSizeUrl": "images/allison-portrait.jpg",
+    "fullSizeUrl": "/images/fullsize-webp/allison-portrait.webp",
     "thumbnailUrl": "/images/thumbnails/allison-portrait.webp",
     "location": "West Dover, VT",
     "date": "Oct 24, 2026",
@@ -1256,11 +1256,11 @@
     "category": [
       2
     ],
-    "displayUrl": "/images/fullsize-webp/allison-portrait.webp"
+    "originalUrl": "images/allison-portrait.jpg"
   },
   {
     "id": 58,
-    "fullSizeUrl": "images/allison-river.jpg",
+    "fullSizeUrl": "/images/fullsize-webp/allison-river.webp",
     "thumbnailUrl": "/images/thumbnails/allison-river.webp",
     "location": "West Dover, VT",
     "date": "Oct 24, 2026",
@@ -1279,11 +1279,11 @@
       2,
       3
     ],
-    "displayUrl": "/images/fullsize-webp/allison-river.webp"
+    "originalUrl": "images/allison-river.jpg"
   },
   {
     "id": 59,
-    "fullSizeUrl": "images/richie-backlit-sunset.jpg",
+    "fullSizeUrl": "/images/fullsize-webp/richie-backlit-sunset.webp",
     "thumbnailUrl": "/images/thumbnails/richie-backlit-sunset.webp",
     "location": "West Dover, VT",
     "date": "Oct 24, 2026",
@@ -1301,11 +1301,11 @@
     "category": [
       2
     ],
-    "displayUrl": "/images/fullsize-webp/richie-backlit-sunset.webp"
+    "originalUrl": "images/richie-backlit-sunset.jpg"
   },
   {
     "id": 60,
-    "fullSizeUrl": "images/richie-resevoir.jpg",
+    "fullSizeUrl": "/images/fullsize-webp/richie-resevoir.webp",
     "thumbnailUrl": "/images/thumbnails/richie-resevoir.webp",
     "location": "West Dover, VT",
     "date": "Oct 24, 2026",
@@ -1323,11 +1323,11 @@
     "category": [
       2
     ],
-    "displayUrl": "/images/fullsize-webp/richie-resevoir.webp"
+    "originalUrl": "images/richie-resevoir.jpg"
   },
   {
     "id": 61,
-    "fullSizeUrl": "images/sunset-trio.jpg",
+    "fullSizeUrl": "/images/fullsize-webp/sunset-trio.webp",
     "thumbnailUrl": "/images/thumbnails/sunset-trio.webp",
     "location": "West Dover, VT",
     "date": "Oct 24, 2026",
@@ -1345,11 +1345,11 @@
     "category": [
       2
     ],
-    "displayUrl": "/images/fullsize-webp/sunset-trio.webp"
+    "originalUrl": "images/sunset-trio.jpg"
   },
   {
     "id": 62,
-    "fullSizeUrl": "images/orion.jpg",
+    "fullSizeUrl": "/images/fullsize-webp/orion.webp",
     "thumbnailUrl": "/images/thumbnails/orion.webp",
     "location": "West Dover, VT",
     "date": "Oct 25, 2026",
@@ -1367,11 +1367,11 @@
     "category": [
       3
     ],
-    "displayUrl": "/images/fullsize-webp/orion.webp"
+    "originalUrl": "images/orion.jpg"
   },
   {
     "id": 63,
-    "fullSizeUrl": "images/allison-grace.jpg",
+    "fullSizeUrl": "/images/fullsize-webp/allison-grace.webp",
     "thumbnailUrl": "/images/thumbnails/allison-grace.webp",
     "location": "Rochester, NY",
     "date": "Oct 30, 2026",
@@ -1389,11 +1389,11 @@
     "category": [
       2
     ],
-    "displayUrl": "/images/fullsize-webp/allison-grace.webp"
+    "originalUrl": "images/allison-grace.jpg"
   },
   {
     "id": 64,
-    "fullSizeUrl": "images/richie-linguine.jpg",
+    "fullSizeUrl": "/images/fullsize-webp/richie-linguine.webp",
     "thumbnailUrl": "/images/thumbnails/richie-linguine.webp",
     "location": "Rochester, NY",
     "date": "Oct 30, 2026",
@@ -1411,6 +1411,182 @@
     "category": [
       2
     ],
-    "displayUrl": "/images/fullsize-webp/richie-linguine.webp"
+    "originalUrl": "images/richie-linguine.jpg"
+  },
+  {
+    "id": 65,
+    "originalUrl": "images/glitter-tears-pink.jpg",
+    "fullSizeUrl": "/images/fullsize-webp/glitter-tears-pink.webp",
+    "thumbnailUrl": "/images/thumbnails/glitter-tears-pink.webp",
+    "location": "Rochester, NY",
+    "date": "Nov 12, 2026",
+    "caption": "",
+    "camera": "Canon EOS R50",
+    "lens": "RF50mm F1.8 STM",
+    "fstop": "ƒ/1.8",
+    "shutter": "1/15",
+    "iso": 1000,
+    "flash": "Off",
+    "width": 4842,
+    "height": 3228,
+    "orientation": "landscape",
+    "highlight": "n",
+    "category": [
+      2
+    ]
+  },
+  {
+    "id": 66,
+    "originalUrl": "images/isabel-best.jpg",
+    "fullSizeUrl": "/images/fullsize-webp/isabel-best.webp",
+    "thumbnailUrl": "/images/thumbnails/isabel-best.webp",
+    "location": "Rochester, NY",
+    "date": "Nov 14, 2026",
+    "caption": "",
+    "camera": "Canon EOS R50",
+    "lens": "RF50mm F1.8 STM",
+    "fstop": "ƒ/1.8",
+    "shutter": "1/250",
+    "iso": 6400,
+    "flash": "Off",
+    "width": 3733,
+    "height": 5600,
+    "orientation": "portrait",
+    "highlight": "y",
+    "category": [
+      2
+    ]
+  },
+  {
+    "id": 67,
+    "originalUrl": "images/isabel-green-1.jpg",
+    "fullSizeUrl": "/images/fullsize-webp/isabel-green-1.webp",
+    "thumbnailUrl": "/images/thumbnails/isabel-green-1.webp",
+    "location": "Rochester, NY",
+    "date": "Nov 14, 2026",
+    "caption": "",
+    "camera": "Canon EOS R50",
+    "lens": "RF50mm F1.8 STM",
+    "fstop": "ƒ/1.8",
+    "shutter": "1/250",
+    "iso": 6400,
+    "flash": "Off",
+    "width": 1792,
+    "height": 2389,
+    "orientation": "portrait",
+    "highlight": "y",
+    "category": [
+      2
+    ]
+  },
+  {
+    "id": 68,
+    "originalUrl": "images/isabel-green-2.jpg",
+    "fullSizeUrl": "/images/fullsize-webp/isabel-green-2.webp",
+    "thumbnailUrl": "/images/thumbnails/isabel-green-2.webp",
+    "location": "Rochester, NY",
+    "date": "Nov 14, 2026",
+    "caption": "",
+    "camera": "Canon EOS R50",
+    "lens": "RF50mm F1.8 STM",
+    "fstop": "ƒ/1.8",
+    "shutter": "1/250",
+    "iso": 2500,
+    "flash": "Off",
+    "width": 3330,
+    "height": 2220,
+    "orientation": "landscape",
+    "highlight": "n",
+    "category": [
+      2
+    ]
+  },
+  {
+    "id": 69,
+    "originalUrl": "images/mae.jpg",
+    "fullSizeUrl": "/images/fullsize-webp/mae.webp",
+    "thumbnailUrl": "/images/thumbnails/mae.webp",
+    "location": "Rochester, NY",
+    "date": "Nov 14, 2026",
+    "caption": "",
+    "camera": "Canon EOS R50",
+    "lens": "RF50mm F1.8 STM",
+    "fstop": "ƒ/1.8",
+    "shutter": "1/250",
+    "iso": 3200,
+    "flash": "Off",
+    "width": 3000,
+    "height": 4000,
+    "orientation": "portrait",
+    "highlight": "y",
+    "category": [
+      2
+    ]
+  },
+  {
+    "id": 70,
+    "originalUrl": "images/falling-glitter.jpg",
+    "fullSizeUrl": "/images/fullsize-webp/falling-glitter.webp",
+    "thumbnailUrl": "/images/thumbnails/falling-glitter.webp",
+    "location": "Rochester, NY",
+    "date": "Nov 19, 2026",
+    "caption": "",
+    "camera": "Canon EOS R50",
+    "lens": "RF50mm F1.8 STM",
+    "fstop": "ƒ/2.8",
+    "shutter": "1/50",
+    "iso": 1600,
+    "flash": "Off",
+    "width": 5636,
+    "height": 3757,
+    "orientation": "landscape",
+    "highlight": "n",
+    "category": [
+      2
+    ]
+  },
+  {
+    "id": 71,
+    "originalUrl": "images/i-know-the-end.jpg",
+    "fullSizeUrl": "/images/fullsize-webp/i-know-the-end.webp",
+    "thumbnailUrl": "/images/thumbnails/i-know-the-end.webp",
+    "location": "Rochester, NY",
+    "date": "Nov 19, 2026",
+    "caption": "",
+    "camera": "Canon EOS R50",
+    "lens": "RF50mm F1.8 STM",
+    "fstop": "ƒ/2.8",
+    "shutter": "1/30",
+    "iso": 1600,
+    "flash": "Off",
+    "width": 6000,
+    "height": 4000,
+    "orientation": "landscape",
+    "highlight": "y",
+    "category": [
+      2
+    ]
+  },
+  {
+    "id": 72,
+    "originalUrl": "images/moon.jpg",
+    "fullSizeUrl": "/images/fullsize-webp/moon.webp",
+    "thumbnailUrl": "/images/thumbnails/moon.webp",
+    "location": "Rochester, NY",
+    "date": "Nov 19, 2026",
+    "caption": "",
+    "camera": "Canon EOS R50",
+    "lens": "RF50mm F1.8 STM",
+    "fstop": "ƒ/3.2",
+    "shutter": "1/160",
+    "iso": 1250,
+    "flash": "Off",
+    "width": 5630,
+    "height": 3753,
+    "orientation": "landscape",
+    "highlight": "n",
+    "category": [
+      2
+    ]
   }
 ]

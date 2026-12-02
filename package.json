@@ -11,7 +11,8 @@
     "extract-exif": "node src/extractExif.js",
     "reorder-photos": "node src/reorderJson.js",
     "generate-thumbnails": "node src/generateThumbnails.js",
-    "process-photos": "npm run extract-exif && npm run reorder-photos",
+    "generate-display-webps": "node src/generateDisplayWebPs.js",
+    "process-photos": "node src/processPhotos.js",
     "predeploy": "npm run build",
     "deploy": "gh-pages -d out"
   },

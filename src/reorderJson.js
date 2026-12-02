@@ -2,7 +2,7 @@ const fs = require("fs-extra");
 const path = require("path");
 
 const photosFile = path.join(__dirname, "data", "photos.json");
-const publicImagesDir = path.join(__dirname, "..", "public", "images");
+const publicDir = path.join(__dirname, "..", "public");
 
 function parseDate(value) {
   if (typeof value !== "string" || !value.trim()) return null;
@@ -12,16 +12,12 @@ function parseDate(value) {
 }
 
 function photoExists(photo) {
-  const relativePath = photo.fullSizeUrl || photo.fullSizedUrl;
-
-  if (typeof relativePath !== "string" || !relativePath.trim()) {
-    return false;
-  }
-
-  const normalizedPath = relativePath.replace(/^\/+/, "");
-  const fullPath = path.join(publicImagesDir, path.basename(normalizedPath));
-
-  return fs.existsSync(fullPath);
+  return [photo.originalUrl, photo.fullSizeUrl, photo.fullSizedUrl]
+    .filter((relativePath) => typeof relativePath === "string" && relativePath.trim())
+    .some((relativePath) => {
+      const normalizedPath = relativePath.replace(/^[/\\]+/, "").replace(/\//g, path.sep);
+      return fs.existsSync(path.join(publicDir, normalizedPath));
+    });
 }
 
 async function main() {
