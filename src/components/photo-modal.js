@@ -5,6 +5,11 @@ export default function PhotoModal({ photo, onClose, onPrev, onNext }) {
   const fullSizeUrl = photo.fullSizeUrl.startsWith("/")
     ? photo.fullSizeUrl
     : `/${photo.fullSizeUrl}`;
+  const displayUrl = photo.displayUrl
+    ? photo.displayUrl.startsWith("/")
+      ? photo.displayUrl
+      : `/${photo.displayUrl}`
+    : fullSizeUrl;
   const [showMagnifier, setShowMagnifier] = useState(false);
   const [isZoomCursorEnabled, setIsZoomCursorEnabled] = useState(false);
   const [magnifierPos, setMagnifierPos] = useState({ x: 0, y: 0 });
@@ -94,7 +99,7 @@ export default function PhotoModal({ photo, onClose, onPrev, onNext }) {
             }}
           >
             <Image
-              src={fullSizeUrl}
+              src={displayUrl}
               alt={photo.caption}
               fill
               className="object-contain max-h-full rounded"

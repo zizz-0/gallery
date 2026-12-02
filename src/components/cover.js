@@ -4,10 +4,10 @@ export default function Cover() {
       <picture className="absolute inset-0">
         <source
           media="(max-width: 767px)"
-          srcSet="/secondary-images/IMG_7593.jpg"
+          srcSet="/secondary-images/IMG_7593.webp"
         />
         <img
-          src="/secondary-images/IMG_8179.jpg"
+          src="/secondary-images/IMG_8179.webp"
           alt=""
           className="h-full w-full object-cover object-center"
         />

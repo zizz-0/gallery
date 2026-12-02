@@ -5,11 +5,13 @@ const { stat, unlink } = require("fs/promises");
 const { existsSync } = require("fs");
 const readline = require("readline");
 const createThumbnail = require("./createThumbnail");
+const createDisplayWebP = require("./createDisplayWebP");
 
 const exiftool = new ExifTool();
 
 const imagesDir = path.join(__dirname, "..", "public", "images");
 const thumbnailsDir = path.join(imagesDir, "thumbnails");
+const displayImagesDir = path.join(imagesDir, "fullsize-webp");
 const outputFile = path.join(__dirname, "data", "photos.json");
 
 const rl = readline.createInterface({
@@ -75,6 +77,13 @@ function formatExifDate(dateInput) {
     if (fullSizeUrl == `images/me3.JPG`) continue;
     if (fullSizeUrl == `images/danger_sign.jpg`) continue;
 
+    const displayFilename = `${path.parse(file).name}.webp`;
+    await createDisplayWebP(
+      filePath,
+      path.join(displayImagesDir, displayFilename)
+    );
+    const displayUrl = `/images/fullsize-webp/${displayFilename}`;
+
     const existingIndex = photoData.findIndex((p) => p.fullSizeUrl === fullSizeUrl);
     const sourceThumbnailName =
       existingIndex >= 0 && photoData[existingIndex].thumbnailUrl
@@ -109,6 +118,7 @@ function formatExifDate(dateInput) {
       photoData[existingIndex] = {
         ...photoData[existingIndex],
         fullSizeUrl,
+        displayUrl,
         thumbnailUrl,
         date: formattedDate || photoData[existingIndex].date,
         camera: metadata.Model || photoData[existingIndex].camera || "",
@@ -137,6 +147,7 @@ function formatExifDate(dateInput) {
     const newPhoto = {
       id: nextId++,
       fullSizeUrl,
+      displayUrl,
       thumbnailUrl,
       location: location,
       date: formattedDate,

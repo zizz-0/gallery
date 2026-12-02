@@ -18,7 +18,8 @@
       2
     ],
     "width": 1024,
-    "height": 683
+    "height": 683,
+    "displayUrl": "/images/fullsize-webp/richie-ellie.webp"
   },
   {
     "id": 2,
@@ -39,7 +40,8 @@
       2
     ],
     "width": 683,
-    "height": 1024
+    "height": 1024,
+    "displayUrl": "/images/fullsize-webp/richie.webp"
   },
   {
     "id": 3,
@@ -60,7 +62,8 @@
       1
     ],
     "width": 683,
-    "height": 1024
+    "height": 1024,
+    "displayUrl": "/images/fullsize-webp/eagle1.webp"
   },
   {
     "id": 4,
@@ -81,7 +84,8 @@
       1
     ],
     "width": 594,
-    "height": 907
+    "height": 907,
+    "displayUrl": "/images/fullsize-webp/eagle2.webp"
   },
   {
     "id": 5,
@@ -102,7 +106,8 @@
       1
     ],
     "width": 683,
-    "height": 1024
+    "height": 1024,
+    "displayUrl": "/images/fullsize-webp/chickadee3.webp"
   },
   {
     "id": 6,
@@ -123,7 +128,8 @@
       1
     ],
     "width": 1024,
-    "height": 683
+    "height": 683,
+    "displayUrl": "/images/fullsize-webp/chickadee4.webp"
   },
   {
     "id": 7,
@@ -144,7 +150,8 @@
       3
     ],
     "width": 1024,
-    "height": 683
+    "height": 683,
+    "displayUrl": "/images/fullsize-webp/trail-map.webp"
   },
   {
     "id": 8,
@@ -166,7 +173,8 @@
       3
     ],
     "width": 683,
-    "height": 1024
+    "height": 1024,
+    "displayUrl": "/images/fullsize-webp/trailhead1.webp"
   },
   {
     "id": 9,
@@ -187,7 +195,8 @@
       3
     ],
     "width": 1024,
-    "height": 683
+    "height": 683,
+    "displayUrl": "/images/fullsize-webp/fairy-house.webp"
   },
   {
     "id": 10,
@@ -208,7 +217,8 @@
       1
     ],
     "width": 683,
-    "height": 1024
+    "height": 1024,
+    "displayUrl": "/images/fullsize-webp/cardinal.webp"
   },
   {
     "id": 11,
@@ -229,7 +239,8 @@
       2
     ],
     "width": 6000,
-    "height": 4000
+    "height": 4000,
+    "displayUrl": "/images/fullsize-webp/evan-amber1.webp"
   },
   {
     "id": 12,
@@ -250,7 +261,8 @@
       2
     ],
     "width": 3159,
-    "height": 4739
+    "height": 4739,
+    "displayUrl": "/images/fullsize-webp/evan-amber2.webp"
   },
   {
     "id": 13,
@@ -271,7 +283,8 @@
       2
     ],
     "width": 683,
-    "height": 1024
+    "height": 1024,
+    "displayUrl": "/images/fullsize-webp/rebecca-amber.webp"
   },
   {
     "id": 14,
@@ -292,7 +305,8 @@
       2
     ],
     "width": 683,
-    "height": 1024
+    "height": 1024,
+    "displayUrl": "/images/fullsize-webp/rebecca-amber-2.webp"
   },
   {
     "id": 15,
@@ -314,7 +328,8 @@
     "category": [
       1,
       3
-    ]
+    ],
+    "displayUrl": "/images/fullsize-webp/woodpecker.webp"
   },
   {
     "id": 16,
@@ -335,7 +350,8 @@
     "highlight": "n",
     "category": [
       3
-    ]
+    ],
+    "displayUrl": "/images/fullsize-webp/vines.webp"
   },
   {
     "id": 17,
@@ -356,7 +372,8 @@
     "highlight": "y",
     "category": [
       3
-    ]
+    ],
+    "displayUrl": "/images/fullsize-webp/fall-trees.webp"
   },
   {
     "id": 18,
@@ -377,7 +394,8 @@
     "highlight": "n",
     "category": [
       3
-    ]
+    ],
+    "displayUrl": "/images/fullsize-webp/forest-path.webp"
   },
   {
     "id": 19,
@@ -398,7 +416,8 @@
     "highlight": "n",
     "category": [
       3
-    ]
+    ],
+    "displayUrl": "/images/fullsize-webp/hill.webp"
   },
   {
     "id": 20,
@@ -419,7 +438,8 @@
     "highlight": "y",
     "category": [
       3
-    ]
+    ],
+    "displayUrl": "/images/fullsize-webp/leaves.webp"
   },
   {
     "id": 21,
@@ -440,7 +460,8 @@
     "highlight": "n",
     "category": [
       3
-    ]
+    ],
+    "displayUrl": "/images/fullsize-webp/jetski.webp"
   },
   {
     "id": 22,
@@ -461,7 +482,8 @@
     "highlight": "n",
     "category": [
       2
-    ]
+    ],
+    "displayUrl": "/images/fullsize-webp/letchworth-dana.webp"
   },
   {
     "id": 23,
@@ -483,7 +505,8 @@
     "category": [
       2,
       3
-    ]
+    ],
+    "displayUrl": "/images/fullsize-webp/letchworth-richie.webp"
   },
   {
     "id": 24,
@@ -504,7 +527,8 @@
     "highlight": "y",
     "category": [
       2
-    ]
+    ],
+    "displayUrl": "/images/fullsize-webp/prom-cropped-date.webp"
   },
   {
     "id": 25,
@@ -525,7 +549,8 @@
     "highlight": "n",
     "category": [
       2
-    ]
+    ],
+    "displayUrl": "/images/fullsize-webp/prom-date.webp"
   },
   {
     "id": 26,
@@ -546,7 +571,8 @@
     "highlight": "y",
     "category": [
       2
-    ]
+    ],
+    "displayUrl": "/images/fullsize-webp/prom-full-dress.webp"
   },
   {
     "id": 27,
@@ -567,7 +593,8 @@
     "highlight": "n",
     "category": [
       2
-    ]
+    ],
+    "displayUrl": "/images/fullsize-webp/prom-portrait.webp"
   },
   {
     "id": 28,
@@ -588,7 +615,8 @@
     "highlight": "n",
     "category": [
       2
-    ]
+    ],
+    "displayUrl": "/images/fullsize-webp/grad-cap-backward.webp"
   },
   {
     "id": 29,
@@ -609,7 +637,8 @@
     "highlight": "n",
     "category": [
       2
-    ]
+    ],
+    "displayUrl": "/images/fullsize-webp/grad-cap-toss.webp"
   },
   {
     "id": 30,
@@ -630,7 +659,8 @@
     "highlight": "n",
     "category": [
       2
-    ]
+    ],
+    "displayUrl": "/images/fullsize-webp/grad-crouch.webp"
   },
   {
     "id": 31,
@@ -651,7 +681,8 @@
     "highlight": "y",
     "category": [
       2
-    ]
+    ],
+    "displayUrl": "/images/fullsize-webp/grad-off-shoulder.webp"
   },
   {
     "id": 32,
@@ -672,7 +703,8 @@
     "highlight": "n",
     "category": [
       2
-    ]
+    ],
+    "displayUrl": "/images/fullsize-webp/grad-tree.webp"
   },
   {
     "id": 33,
@@ -693,7 +725,8 @@
     "highlight": "n",
     "category": [
       2
-    ]
+    ],
+    "displayUrl": "/images/fullsize-webp/quinnipiac.webp"
   },
   {
     "id": 34,
@@ -714,7 +747,8 @@
     "highlight": "n",
     "category": [
       2
-    ]
+    ],
+    "displayUrl": "/images/fullsize-webp/mia-playground-1.webp"
   },
   {
     "id": 35,
@@ -735,7 +769,8 @@
     "highlight": "n",
     "category": [
       2
-    ]
+    ],
+    "displayUrl": "/images/fullsize-webp/mia-playground-2.webp"
   },
   {
     "id": 36,
@@ -756,7 +791,8 @@
     "highlight": "y",
     "category": [
       2
-    ]
+    ],
+    "displayUrl": "/images/fullsize-webp/end-school-zone.webp"
   },
   {
     "id": 37,
@@ -777,7 +813,8 @@
     "highlight": "n",
     "category": [
       1
-    ]
+    ],
+    "displayUrl": "/images/fullsize-webp/swallow_1.webp"
   },
   {
     "id": 38,
@@ -798,7 +835,8 @@
     "highlight": "n",
     "category": [
       1
-    ]
+    ],
+    "displayUrl": "/images/fullsize-webp/swallow_2.webp"
   },
   {
     "id": 39,
@@ -820,7 +858,8 @@
     "category": [
       2,
       3
-    ]
+    ],
+    "displayUrl": "/images/fullsize-webp/walking_trail.webp"
   },
   {
     "id": 40,
@@ -841,7 +880,8 @@
     "highlight": "n",
     "category": [
       3
-    ]
+    ],
+    "displayUrl": "/images/fullsize-webp/glen_waterfall.webp"
   },
   {
     "id": 41,
@@ -863,7 +903,8 @@
     "category": [
       2,
       3
-    ]
+    ],
+    "displayUrl": "/images/fullsize-webp/richie_glen.webp"
   },
   {
     "id": 42,
@@ -884,7 +925,8 @@
     "highlight": "n",
     "category": [
       3
-    ]
+    ],
+    "displayUrl": "/images/fullsize-webp/waterfall_bridge.webp"
   },
   {
     "id": 43,
@@ -905,7 +947,8 @@
     "highlight": "y",
     "category": [
       2
-    ]
+    ],
+    "displayUrl": "/images/fullsize-webp/aidan-tree.webp"
   },
   {
     "id": 44,
@@ -926,7 +969,8 @@
     "highlight": "y",
     "category": [
       2
-    ]
+    ],
+    "displayUrl": "/images/fullsize-webp/zoe-tree.webp"
   },
   {
     "id": 45,
@@ -947,7 +991,8 @@
     "highlight": "n",
     "category": [
       2
-    ]
+    ],
+    "displayUrl": "/images/fullsize-webp/allison-stairs.webp"
   },
   {
     "id": 46,
@@ -968,7 +1013,8 @@
     "highlight": "n",
     "category": [
       2
-    ]
+    ],
+    "displayUrl": "/images/fullsize-webp/family-portrait.webp"
   },
   {
     "id": 47,
@@ -989,7 +1035,8 @@
     "highlight": "n",
     "category": [
       2
-    ]
+    ],
+    "displayUrl": "/images/fullsize-webp/lightpost.webp"
   },
   {
     "id": 48,
@@ -1010,7 +1057,8 @@
     "highlight": "n",
     "category": [
       2
-    ]
+    ],
+    "displayUrl": "/images/fullsize-webp/railing.webp"
   },
   {
     "id": 49,
@@ -1031,7 +1079,8 @@
     "highlight": "n",
     "category": [
       2
-    ]
+    ],
+    "displayUrl": "/images/fullsize-webp/tyler-cam.webp"
   },
   {
     "id": 50,
@@ -1052,7 +1101,8 @@
     "highlight": "n",
     "category": [
       2
-    ]
+    ],
+    "displayUrl": "/images/fullsize-webp/evan-amber-picnic-table.webp"
   },
   {
     "id": 51,
@@ -1073,7 +1123,8 @@
     "highlight": "y",
     "category": [
       2
-    ]
+    ],
+    "displayUrl": "/images/fullsize-webp/evan-amber-posed.webp"
   },
   {
     "id": 52,
@@ -1094,7 +1145,8 @@
     "highlight": "y",
     "category": [
       2
-    ]
+    ],
+    "displayUrl": "/images/fullsize-webp/evan-amber-sitting-down.webp"
   },
   {
     "id": 53,
@@ -1115,7 +1167,8 @@
     "highlight": "y",
     "category": [
       2
-    ]
+    ],
+    "displayUrl": "/images/fullsize-webp/evan-amber-picnic-2.webp"
   },
   {
     "id": 54,
@@ -1136,7 +1189,8 @@
     "highlight": "y",
     "category": [
       2
-    ]
+    ],
+    "displayUrl": "/images/fullsize-webp/evan-amber-dance.webp"
   },
   {
     "id": 55,
@@ -1157,7 +1211,8 @@
     "highlight": "y",
     "category": [
       2
-    ]
+    ],
+    "displayUrl": "/images/fullsize-webp/evan-amber-laugh.webp"
   },
   {
     "id": 56,
@@ -1178,7 +1233,8 @@
     "highlight": "n",
     "category": [
       2
-    ]
+    ],
+    "displayUrl": "/images/fullsize-webp/aidan-facing-resevoir.webp"
   },
   {
     "id": 57,
@@ -1199,7 +1255,8 @@
     "highlight": "y",
     "category": [
       2
-    ]
+    ],
+    "displayUrl": "/images/fullsize-webp/allison-portrait.webp"
   },
   {
     "id": 58,
@@ -1221,7 +1278,8 @@
     "category": [
       2,
       3
-    ]
+    ],
+    "displayUrl": "/images/fullsize-webp/allison-river.webp"
   },
   {
     "id": 59,
@@ -1242,7 +1300,8 @@
     "highlight": "y",
     "category": [
       2
-    ]
+    ],
+    "displayUrl": "/images/fullsize-webp/richie-backlit-sunset.webp"
   },
   {
     "id": 60,
@@ -1263,7 +1322,8 @@
     "highlight": "y",
     "category": [
       2
-    ]
+    ],
+    "displayUrl": "/images/fullsize-webp/richie-resevoir.webp"
   },
   {
     "id": 61,
@@ -1284,7 +1344,8 @@
     "highlight": "n",
     "category": [
       2
-    ]
+    ],
+    "displayUrl": "/images/fullsize-webp/sunset-trio.webp"
   },
   {
     "id": 62,
@@ -1305,7 +1366,8 @@
     "highlight": "n",
     "category": [
       3
-    ]
+    ],
+    "displayUrl": "/images/fullsize-webp/orion.webp"
   },
   {
     "id": 63,
@@ -1326,7 +1388,8 @@
     "highlight": "n",
     "category": [
       2
-    ]
+    ],
+    "displayUrl": "/images/fullsize-webp/allison-grace.webp"
   },
   {
     "id": 64,
@@ -1347,6 +1410,7 @@
     "highlight": "n",
     "category": [
       2
-    ]
+    ],
+    "displayUrl": "/images/fullsize-webp/richie-linguine.webp"
   }
 ]

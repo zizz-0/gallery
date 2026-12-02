@@ -8,8 +8,10 @@
     "build": "next build",
     "start": "next start",
     "lint": "next lint",
+    "extract-exif": "node src/extractExif.js",
     "reorder-photos": "node src/reorderJson.js",
     "generate-thumbnails": "node src/generateThumbnails.js",
+    "process-photos": "npm run extract-exif && npm run reorder-photos",
     "predeploy": "npm run build",
     "deploy": "gh-pages -d out"
   },

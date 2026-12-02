@@ -37,10 +37,12 @@ async function generateThumbnails() {
       .find((filePath) => existsSync(filePath));
 
     if (legacyThumbnailPath || !existsSync(thumbnailPath)) {
-      const sourcePath = legacyThumbnailPath
-        ? legacyThumbnailPath
-        : path.join(imagesDir, path.basename(photo.fullSizeUrl));
-      await createThumbnail(sourcePath, thumbnailPath);
+      if (legacyThumbnailPath || !existsSync(thumbnailPath)) {
+        const sourcePath = legacyThumbnailPath
+          ? legacyThumbnailPath
+          : path.join(imagesDir, path.basename(photo.fullSizeUrl));
+        await createThumbnail(sourcePath, thumbnailPath);
+      }
     }
     if (legacyThumbnailPath && legacyThumbnailPath !== thumbnailPath) {
       await unlink(legacyThumbnailPath);

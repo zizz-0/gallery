@@ -14,7 +14,7 @@ export default function ScrollHighlights({ photos }) {
             "
           >
             <img
-            src={photo.fullSizeUrl}
+            src={photo.displayUrl || photo.fullSizeUrl}
             alt={photo.caption}
             className={`w-full h-full border-solid border-2 border-white ${
                 photo.fullSizeUrl.startsWith("images/prom") || photo.fullSizeUrl.startsWith("images/letchworth")
