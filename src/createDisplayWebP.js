@@ -7,7 +7,13 @@ async function createDisplayWebP(inputPath, outputPath) {
 
   await sharp(inputPath)
     .rotate()
-    .webp({ quality: 90 })
+    .resize({
+      width: 3200,
+      height: 3200,
+      fit: "inside",
+      withoutEnlargement: true,
+    })
+    .webp({ quality: 86 })
     .toFile(outputPath);
 }
 

@@ -103,8 +103,11 @@ export default function PhotoModal({ photo, onClose, onPrev, onNext }) {
               alt={photo.caption}
               fill
               className="object-contain max-h-full rounded"
-              onLoadingComplete={({ naturalWidth, naturalHeight }) =>
-                setNaturalSize({ width: naturalWidth, height: naturalHeight })
+              onLoad={(event) =>
+                setNaturalSize({
+                  width: event.currentTarget.naturalWidth,
+                  height: event.currentTarget.naturalHeight,
+                })
               }
             />
 
@@ -120,7 +123,7 @@ export default function PhotoModal({ photo, onClose, onPrev, onNext }) {
                   borderRadius: '5%',
                   boxShadow: '0 0 8px 2px rgba(0,0,0,0.3)',
                   backgroundColor: 'white',
-                  backgroundImage: `url(${fullSizeUrl})`,
+                  backgroundImage: `url(${displayUrl})`,
                   backgroundRepeat: 'no-repeat',
                   backgroundSize: `${displayedWidth * zoom}px ${displayedHeight * zoom}px`,
                   backgroundPositionX: `${-(magnifierPos.x - (containerRef.current.offsetWidth - displayedWidth) / 2) *
