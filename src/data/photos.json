@@ -1393,28 +1393,6 @@
   },
   {
     "id": 64,
-    "fullSizeUrl": "/images/fullsize-webp/richie-linguine.webp",
-    "thumbnailUrl": "/images/thumbnails/richie-linguine.webp",
-    "location": "Rochester, NY",
-    "date": "Oct 30, 2026",
-    "caption": "",
-    "camera": "Canon EOS R50",
-    "lens": "RF-S18-45mm F4.5-6.3 IS STM",
-    "fstop": "ƒ/5.6",
-    "shutter": "1/25",
-    "iso": 6400,
-    "flash": "Off",
-    "width": 3674,
-    "height": 4592,
-    "orientation": "portrait",
-    "highlight": "n",
-    "category": [
-      2
-    ],
-    "originalUrl": "images/richie-linguine.jpg"
-  },
-  {
-    "id": 65,
     "originalUrl": "images/glitter-tears-pink.jpg",
     "fullSizeUrl": "/images/fullsize-webp/glitter-tears-pink.webp",
     "thumbnailUrl": "/images/thumbnails/glitter-tears-pink.webp",
@@ -1436,7 +1414,7 @@
     ]
   },
   {
-    "id": 66,
+    "id": 65,
     "originalUrl": "images/isabel-best.jpg",
     "fullSizeUrl": "/images/fullsize-webp/isabel-best.webp",
     "thumbnailUrl": "/images/thumbnails/isabel-best.webp",
@@ -1458,7 +1436,7 @@
     ]
   },
   {
-    "id": 67,
+    "id": 66,
     "originalUrl": "images/isabel-green-1.jpg",
     "fullSizeUrl": "/images/fullsize-webp/isabel-green-1.webp",
     "thumbnailUrl": "/images/thumbnails/isabel-green-1.webp",
@@ -1480,7 +1458,7 @@
     ]
   },
   {
-    "id": 68,
+    "id": 67,
     "originalUrl": "images/isabel-green-2.jpg",
     "fullSizeUrl": "/images/fullsize-webp/isabel-green-2.webp",
     "thumbnailUrl": "/images/thumbnails/isabel-green-2.webp",
@@ -1502,7 +1480,7 @@
     ]
   },
   {
-    "id": 69,
+    "id": 68,
     "originalUrl": "images/mae.jpg",
     "fullSizeUrl": "/images/fullsize-webp/mae.webp",
     "thumbnailUrl": "/images/thumbnails/mae.webp",
@@ -1524,7 +1502,7 @@
     ]
   },
   {
-    "id": 70,
+    "id": 69,
     "originalUrl": "images/falling-glitter.jpg",
     "fullSizeUrl": "/images/fullsize-webp/falling-glitter.webp",
     "thumbnailUrl": "/images/thumbnails/falling-glitter.webp",
@@ -1546,7 +1524,7 @@
     ]
   },
   {
-    "id": 71,
+    "id": 70,
     "originalUrl": "images/i-know-the-end.jpg",
     "fullSizeUrl": "/images/fullsize-webp/i-know-the-end.webp",
     "thumbnailUrl": "/images/thumbnails/i-know-the-end.webp",
@@ -1568,7 +1546,7 @@
     ]
   },
   {
-    "id": 72,
+    "id": 71,
     "originalUrl": "images/moon.jpg",
     "fullSizeUrl": "/images/fullsize-webp/moon.webp",
     "thumbnailUrl": "/images/thumbnails/moon.webp",
@@ -1585,6 +1563,204 @@
     "height": 3753,
     "orientation": "landscape",
     "highlight": "n",
+    "category": [
+      2
+    ]
+  },
+  {
+    "id": 72,
+    "originalUrl": "images/aleck-graffiti.jpg",
+    "fullSizeUrl": "/images/fullsize-webp/aleck-graffiti.webp",
+    "thumbnailUrl": "/images/thumbnails/aleck-graffiti.webp",
+    "location": "Rochester, NY",
+    "date": "Dec 6, 2026",
+    "caption": "",
+    "camera": "Canon EOS R50",
+    "lens": "RF28-70mm F2.8 IS STM",
+    "fstop": "ƒ/2.8",
+    "shutter": "1/20",
+    "iso": 400,
+    "flash": "Off",
+    "width": 6000,
+    "height": 4000,
+    "orientation": "landscape",
+    "highlight": "n",
+    "category": [
+      2
+    ]
+  },
+  {
+    "id": 73,
+    "originalUrl": "images/aleck-isabel-fence.jpg",
+    "fullSizeUrl": "/images/fullsize-webp/aleck-isabel-fence.webp",
+    "thumbnailUrl": "/images/thumbnails/aleck-isabel-fence.webp",
+    "location": "Rochester, NY",
+    "date": "Dec 6, 2026",
+    "caption": "",
+    "camera": "Canon EOS R50",
+    "lens": "RF28-70mm F2.8 IS STM",
+    "fstop": "ƒ/2.8",
+    "shutter": "1/60",
+    "iso": 800,
+    "flash": "Off",
+    "width": 3359,
+    "height": 4479,
+    "orientation": "portrait",
+    "highlight": "n",
+    "category": [
+      2
+    ]
+  },
+  {
+    "id": 74,
+    "originalUrl": "images/aleck-isabel-stairs.jpg",
+    "fullSizeUrl": "/images/fullsize-webp/aleck-isabel-stairs.webp",
+    "thumbnailUrl": "/images/thumbnails/aleck-isabel-stairs.webp",
+    "location": "Rochester, NY",
+    "date": "Dec 6, 2026",
+    "caption": "",
+    "camera": "Canon EOS R50",
+    "lens": "RF28-70mm F2.8 IS STM",
+    "fstop": "ƒ/2.8",
+    "shutter": "1/20",
+    "iso": 800,
+    "flash": "Off",
+    "width": 5333,
+    "height": 4000,
+    "orientation": "landscape",
+    "highlight": "n",
+    "category": [
+      2
+    ]
+  },
+  {
+    "id": 75,
+    "originalUrl": "images/aleck-red-1.jpg",
+    "fullSizeUrl": "/images/fullsize-webp/aleck-red-1.webp",
+    "thumbnailUrl": "/images/thumbnails/aleck-red-1.webp",
+    "location": "Rochester, NY",
+    "date": "Dec 6, 2026",
+    "caption": "",
+    "camera": "Canon EOS R50",
+    "lens": "RF28-70mm F2.8 IS STM",
+    "fstop": "ƒ/2.8",
+    "shutter": "1/30",
+    "iso": 1600,
+    "flash": "Off",
+    "width": 5881,
+    "height": 3921,
+    "orientation": "landscape",
+    "highlight": "n",
+    "category": [
+      2
+    ]
+  },
+  {
+    "id": 76,
+    "originalUrl": "images/aleck-red-2.jpg",
+    "fullSizeUrl": "/images/fullsize-webp/aleck-red-2.webp",
+    "thumbnailUrl": "/images/thumbnails/aleck-red-2.webp",
+    "location": "Rochester, NY",
+    "date": "Dec 6, 2026",
+    "caption": "",
+    "camera": "Canon EOS R50",
+    "lens": "RF28-70mm F2.8 IS STM",
+    "fstop": "ƒ/2.8",
+    "shutter": "1/30",
+    "iso": 1600,
+    "flash": "Off",
+    "width": 2630,
+    "height": 3945,
+    "orientation": "portrait",
+    "highlight": "n",
+    "category": [
+      2
+    ]
+  },
+  {
+    "id": 77,
+    "originalUrl": "images/aleck-side-lit.jpg",
+    "fullSizeUrl": "/images/fullsize-webp/aleck-side-lit.webp",
+    "thumbnailUrl": "/images/thumbnails/aleck-side-lit.webp",
+    "location": "Rochester, NY",
+    "date": "Dec 6, 2026",
+    "caption": "",
+    "camera": "Canon EOS R50",
+    "lens": "RF28-70mm F2.8 IS STM",
+    "fstop": "ƒ/2.8",
+    "shutter": "1/60",
+    "iso": 800,
+    "flash": "Off",
+    "width": 3649,
+    "height": 5473,
+    "orientation": "portrait",
+    "highlight": "n",
+    "category": [
+      2
+    ]
+  },
+  {
+    "id": 78,
+    "originalUrl": "images/isabel-backlit.jpg",
+    "fullSizeUrl": "/images/fullsize-webp/isabel-backlit.webp",
+    "thumbnailUrl": "/images/thumbnails/isabel-backlit.webp",
+    "location": "Rochester, NY",
+    "date": "Dec 6, 2026",
+    "caption": "",
+    "camera": "Canon EOS R50",
+    "lens": "RF28-70mm F2.8 IS STM",
+    "fstop": "ƒ/2.8",
+    "shutter": "1/30",
+    "iso": 1600,
+    "flash": "Off",
+    "width": 5358,
+    "height": 3572,
+    "orientation": "landscape",
+    "highlight": "n",
+    "category": [
+      2
+    ]
+  },
+  {
+    "id": 79,
+    "originalUrl": "images/isabel-frame.jpg",
+    "fullSizeUrl": "/images/fullsize-webp/isabel-frame.webp",
+    "thumbnailUrl": "/images/thumbnails/isabel-frame.webp",
+    "location": "Rochester, NY",
+    "date": "Dec 6, 2026",
+    "caption": "",
+    "camera": "Canon EOS R50",
+    "lens": "RF28-70mm F2.8 IS STM",
+    "fstop": "ƒ/2.8",
+    "shutter": "1/30",
+    "iso": 1600,
+    "flash": "Off",
+    "width": 5629,
+    "height": 3753,
+    "orientation": "landscape",
+    "highlight": "y",
+    "category": [
+      2
+    ]
+  },
+  {
+    "id": 80,
+    "originalUrl": "images/isabel-graffiti.jpg",
+    "fullSizeUrl": "/images/fullsize-webp/isabel-graffiti.webp",
+    "thumbnailUrl": "/images/thumbnails/isabel-graffiti.webp",
+    "location": "Rochester, NY",
+    "date": "Dec 6, 2026",
+    "caption": "",
+    "camera": "Canon EOS R50",
+    "lens": "RF28-70mm F2.8 IS STM",
+    "fstop": "ƒ/2.8",
+    "shutter": "1/60",
+    "iso": 800,
+    "flash": "Off",
+    "width": 3151,
+    "height": 4727,
+    "orientation": "portrait",
+    "highlight": "y",
     "category": [
       2
     ]

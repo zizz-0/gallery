@@ -11,6 +11,7 @@ export default function PhotoModal({ photo, onClose, onPrev, onNext }) {
   const [naturalSize, setNaturalSize] = useState({ width: 0, height: 0 });
   const [isMobile, setIsMobile] = useState(false);
   const containerRef = useRef(null);
+  const useFocalLength = photo.focal_length && photo.focal_length.trim() !== "";
 
   useEffect(() => {
     const handleResize = () => setIsMobile(window.innerWidth < 768);
@@ -161,7 +162,6 @@ export default function PhotoModal({ photo, onClose, onPrev, onNext }) {
                 />
                 <p className="text-gray-600 text-lg md:text-xl">{photo.lens}</p>
               </div>
-
               <div className="flex flex-row sm:flex-col gap-7 sm:gap-0">
                 <div className="flex gap-2 pb-4 items-center">
                   <Image

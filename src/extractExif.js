@@ -88,23 +88,10 @@ function formatExifDate(dateInput) {
     const thumbnailUrl = `/images/thumbnails/${thumbnailFilename}`;
 
     if (existingIndex >= 0) {
-      const existingPhoto = { ...photoData[existingIndex] };
-      delete existingPhoto.displayUrl;
+      const existingPhoto = photoData[existingIndex];
       photoData[existingIndex] = {
         ...existingPhoto,
-        originalUrl,
-        fullSizeUrl,
-        thumbnailUrl,
-        date: formattedDate || photoData[existingIndex].date,
-        camera: metadata.Model || photoData[existingIndex].camera || "",
-        lens: metadata.Lens || metadata.LensModel || photoData[existingIndex].lens || "",
-        fstop: metadata.FNumber ? `ƒ/${metadata.FNumber}` : photoData[existingIndex].fstop || "",
-        shutter: metadata.ShutterSpeed || metadata.ExposureTime || photoData[existingIndex].shutter || "",
-        iso: metadata.ISO || photoData[existingIndex].iso || "",
-        flash: (metadata.Flash?.includes("Fired") ? "On" : "Off") || photoData[existingIndex].flash || "",
-        width: width || photoData[existingIndex].width,
-        height: height || photoData[existingIndex].height,
-        orientation: orientation || photoData[existingIndex].orientation,
+        focal_length: metadata.FocalLength || existingPhoto.focal_length || "",
       };
       continue;
     }
@@ -128,6 +115,7 @@ function formatExifDate(dateInput) {
       date: formattedDate,
       caption: caption,
       camera: metadata.Model || "",
+      focal_length: metadata.FocalLength || "",
       lens: metadata.Lens || metadata.LensModel || "",
       fstop: metadata.FNumber ? `ƒ/${metadata.FNumber}` : "",
       shutter: metadata.ShutterSpeed || metadata.ExposureTime || "",
