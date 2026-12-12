@@ -93,15 +93,20 @@ export default function PhotoGrid({ photos, initialCategory = "all" }) {
           <div
             key={photo.id}
             onClick={() => setSelectedPhotoIndex(index)}
-            className="cursor-pointer aspect-[1/1] relative hover:opacity-50"
+            className="group relative aspect-square cursor-pointer overflow-hidden"
           >
             <Image
               src={photo.thumbnailUrl}
-              alt={photo.caption}
+              alt={photo.caption || photo.location || "Gallery photo"}
               fill
               sizes="(max-width: 640px) 100w, 300px"
-              className="rounded shadow border-solid border-1"
+              className="rounded border-solid border-1 object-cover transition-transform duration-300 group-hover:opacity-70"
             />
+            {photo.caption && (
+              <div className="pointer-events-none absolute inset-x-0 bottom-0 bg-gradient-to-t from-black/75 to-transparent px-3 pb-3 pt-10 text-sm text-white opacity-0 transition-opacity duration-200 group-hover:opacity-100">
+                {photo.caption}
+              </div>
+            )}
           </div>
         ))}
       </div>
