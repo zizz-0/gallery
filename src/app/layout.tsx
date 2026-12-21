@@ -1,7 +1,6 @@
 import type { Metadata } from "next";
 import { Geist, Geist_Mono } from "next/font/google";
 import Script from "next/script";
-// @ts-expect-error Next.js handles CSS side-effect imports.
 import "./globals.css";
 
 const geistSans = Geist({
