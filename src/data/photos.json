@@ -15,11 +15,12 @@
     "orientation": "landscape",
     "highlight": "n",
     "category": [
-      2
+      1
     ],
     "width": 1024,
     "height": 683,
-    "originalUrl": "images/richie-ellie.jpg"
+    "originalUrl": "images/richie-ellie.jpg",
+    "focal_length": ""
   },
   {
     "id": 2,
@@ -37,11 +38,12 @@
     "orientation": "portrait",
     "highlight": "n",
     "category": [
-      2
+      1
     ],
     "width": 683,
     "height": 1024,
-    "originalUrl": "images/richie.jpg"
+    "originalUrl": "images/richie.jpg",
+    "focal_length": ""
   },
   {
     "id": 3,
@@ -59,11 +61,12 @@
     "orientation": "portrait",
     "highlight": "n",
     "category": [
-      1
+      5
     ],
     "width": 683,
     "height": 1024,
-    "originalUrl": "images/eagle1.jpg"
+    "originalUrl": "images/eagle1.jpg",
+    "focal_length": ""
   },
   {
     "id": 4,
@@ -81,11 +84,12 @@
     "orientation": "portrait",
     "highlight": "n",
     "category": [
-      1
+      5
     ],
     "width": 594,
     "height": 907,
-    "originalUrl": "images/eagle2.jpg"
+    "originalUrl": "images/eagle2.jpg",
+    "focal_length": ""
   },
   {
     "id": 5,
@@ -103,11 +107,12 @@
     "orientation": "portrait",
     "highlight": "n",
     "category": [
-      1
+      5
     ],
     "width": 683,
     "height": 1024,
-    "originalUrl": "images/chickadee3.jpg"
+    "originalUrl": "images/chickadee3.jpg",
+    "focal_length": ""
   },
   {
     "id": 6,
@@ -125,11 +130,12 @@
     "orientation": "landscape",
     "highlight": "n",
     "category": [
-      1
+      5
     ],
     "width": 1024,
     "height": 683,
-    "originalUrl": "images/chickadee4.jpg"
+    "originalUrl": "images/chickadee4.jpg",
+    "focal_length": ""
   },
   {
     "id": 7,
@@ -147,11 +153,12 @@
     "orientation": "landscape",
     "highlight": "n",
     "category": [
-      3
+      5
     ],
     "width": 1024,
     "height": 683,
-    "originalUrl": "images/trail-map.jpg"
+    "originalUrl": "images/trail-map.jpg",
+    "focal_length": ""
   },
   {
     "id": 8,
@@ -168,13 +175,11 @@
     "location": "Mendon Ponds Park, NY",
     "orientation": "portrait",
     "highlight": "n",
-    "category": [
-      2,
-      3
-    ],
+    "category": [],
     "width": 683,
     "height": 1024,
-    "originalUrl": "images/trailhead1.jpg"
+    "originalUrl": "images/trailhead1.jpg",
+    "focal_length": ""
   },
   {
     "id": 9,
@@ -192,33 +197,12 @@
     "orientation": "landscape",
     "highlight": "n",
     "category": [
-      3
+      5
     ],
     "width": 1024,
     "height": 683,
-    "originalUrl": "images/fairy-house.jpg"
-  },
-  {
-    "id": 10,
-    "fullSizeUrl": "/images/fullsize-webp/cardinal.webp",
-    "thumbnailUrl": "/images/thumbnails/cardinal.webp",
-    "caption": "Cardinal perched on a branch",
-    "camera": "Canon EOS R50",
-    "lens": "RF-S 55-210mm F/5-7.1 IS STM",
-    "fstop": "ƒ/7.1",
-    "shutter": "1/200",
-    "iso": "100",
-    "flash": "Off",
-    "date": "Apr 6, 2025",
-    "location": "Mendon Ponds Park, NY",
-    "orientation": "portrait",
-    "highlight": "n",
-    "category": [
-      1
-    ],
-    "width": 683,
-    "height": 1024,
-    "originalUrl": "images/cardinal.jpg"
+    "originalUrl": "images/fairy-house.jpg",
+    "focal_length": ""
   },
   {
     "id": 11,
@@ -240,7 +224,8 @@
     ],
     "width": 6000,
     "height": 4000,
-    "originalUrl": "images/evan-amber1.jpg"
+    "originalUrl": "images/evan-amber1.jpg",
+    "focal_length": ""
   },
   {
     "id": 12,
@@ -262,7 +247,8 @@
     ],
     "width": 3159,
     "height": 4739,
-    "originalUrl": "images/evan-amber2.jpg"
+    "originalUrl": "images/evan-amber2.jpg",
+    "focal_length": ""
   },
   {
     "id": 13,
@@ -284,7 +270,8 @@
     ],
     "width": 683,
     "height": 1024,
-    "originalUrl": "images/rebecca-amber.jpg"
+    "originalUrl": "images/rebecca-amber.jpg",
+    "focal_length": ""
   },
   {
     "id": 14,
@@ -306,7 +293,8 @@
     ],
     "width": 683,
     "height": 1024,
-    "originalUrl": "images/rebecca-amber-2.jpg"
+    "originalUrl": "images/rebecca-amber-2.jpg",
+    "focal_length": ""
   },
   {
     "id": 15,
@@ -326,10 +314,10 @@
     "orientation": "portrait",
     "highlight": "n",
     "category": [
-      1,
-      3
+      5
     ],
-    "originalUrl": "images/woodpecker.jpg"
+    "originalUrl": "images/woodpecker.jpg",
+    "focal_length": "201.0 mm"
   },
   {
     "id": 16,
@@ -349,9 +337,10 @@
     "orientation": "portrait",
     "highlight": "n",
     "category": [
-      3
+      5
     ],
-    "originalUrl": "images/vines.jpg"
+    "originalUrl": "images/vines.jpg",
+    "focal_length": "55.0 mm"
   },
   {
     "id": 17,
@@ -371,9 +360,10 @@
     "orientation": "landscape",
     "highlight": "y",
     "category": [
-      3
+      5
     ],
-    "originalUrl": "images/fall-trees.jpg"
+    "originalUrl": "images/fall-trees.jpg",
+    "focal_length": "60.0 mm"
   },
   {
     "id": 18,
@@ -393,9 +383,10 @@
     "orientation": "landscape",
     "highlight": "n",
     "category": [
-      3
+      5
     ],
-    "originalUrl": "images/forest-path.jpg"
+    "originalUrl": "images/forest-path.jpg",
+    "focal_length": "55.0 mm"
   },
   {
     "id": 19,
@@ -415,9 +406,10 @@
     "orientation": "portrait",
     "highlight": "n",
     "category": [
-      3
+      5
     ],
-    "originalUrl": "images/hill.jpg"
+    "originalUrl": "images/hill.jpg",
+    "focal_length": "55.0 mm"
   },
   {
     "id": 20,
@@ -437,9 +429,10 @@
     "orientation": "landscape",
     "highlight": "y",
     "category": [
-      3
+      5
     ],
-    "originalUrl": "images/leaves.jpg"
+    "originalUrl": "images/leaves.jpg",
+    "focal_length": "210.0 mm"
   },
   {
     "id": 21,
@@ -459,9 +452,10 @@
     "orientation": "portrait",
     "highlight": "n",
     "category": [
-      3
+      5
     ],
-    "originalUrl": "images/jetski.jpg"
+    "originalUrl": "images/jetski.jpg",
+    "focal_length": "91.0 mm"
   },
   {
     "id": 22,
@@ -481,9 +475,10 @@
     "orientation": "landscape",
     "highlight": "n",
     "category": [
-      2
+      1
     ],
-    "originalUrl": "images/letchworth-dana.jpg"
+    "originalUrl": "images/letchworth-dana.jpg",
+    "focal_length": "50.0 mm"
   },
   {
     "id": 23,
@@ -503,10 +498,10 @@
     "orientation": "landscape",
     "highlight": "y",
     "category": [
-      2,
-      3
+      1
     ],
-    "originalUrl": "images/letchworth-richie.jpg"
+    "originalUrl": "images/letchworth-richie.jpg",
+    "focal_length": "50.0 mm"
   },
   {
     "id": 24,
@@ -526,9 +521,10 @@
     "orientation": "landscape",
     "highlight": "y",
     "category": [
-      2
+      3
     ],
-    "originalUrl": "images/prom-cropped-date.jpg"
+    "originalUrl": "images/prom-cropped-date.jpg",
+    "focal_length": "50.0 mm"
   },
   {
     "id": 25,
@@ -548,9 +544,10 @@
     "orientation": "landscape",
     "highlight": "n",
     "category": [
-      2
+      3
     ],
-    "originalUrl": "images/prom-date.jpg"
+    "originalUrl": "images/prom-date.jpg",
+    "focal_length": "50.0 mm"
   },
   {
     "id": 26,
@@ -570,9 +567,10 @@
     "orientation": "portrait",
     "highlight": "y",
     "category": [
-      2
+      1
     ],
-    "originalUrl": "images/prom-full-dress.jpg"
+    "originalUrl": "images/prom-full-dress.jpg",
+    "focal_length": "50.0 mm"
   },
   {
     "id": 27,
@@ -592,9 +590,10 @@
     "orientation": "landscape",
     "highlight": "n",
     "category": [
-      2
+      1
     ],
-    "originalUrl": "images/prom-portrait.jpg"
+    "originalUrl": "images/prom-portrait.jpg",
+    "focal_length": "50.0 mm"
   },
   {
     "id": 28,
@@ -616,7 +615,8 @@
     "category": [
       2
     ],
-    "originalUrl": "images/grad-cap-backward.jpg"
+    "originalUrl": "images/grad-cap-backward.jpg",
+    "focal_length": "50.0 mm"
   },
   {
     "id": 29,
@@ -638,7 +638,8 @@
     "category": [
       2
     ],
-    "originalUrl": "images/grad-cap-toss.jpg"
+    "originalUrl": "images/grad-cap-toss.jpg",
+    "focal_length": "50.0 mm"
   },
   {
     "id": 30,
@@ -660,7 +661,8 @@
     "category": [
       2
     ],
-    "originalUrl": "images/grad-crouch.jpg"
+    "originalUrl": "images/grad-crouch.jpg",
+    "focal_length": "50.0 mm"
   },
   {
     "id": 31,
@@ -682,7 +684,8 @@
     "category": [
       2
     ],
-    "originalUrl": "images/grad-off-shoulder.jpg"
+    "originalUrl": "images/grad-off-shoulder.jpg",
+    "focal_length": "50.0 mm"
   },
   {
     "id": 32,
@@ -704,7 +707,8 @@
     "category": [
       2
     ],
-    "originalUrl": "images/grad-tree.jpg"
+    "originalUrl": "images/grad-tree.jpg",
+    "focal_length": "50.0 mm"
   },
   {
     "id": 33,
@@ -726,7 +730,8 @@
     "category": [
       2
     ],
-    "originalUrl": "images/quinnipiac.jpg"
+    "originalUrl": "images/quinnipiac.jpg",
+    "focal_length": "50.0 mm"
   },
   {
     "id": 34,
@@ -748,7 +753,8 @@
     "category": [
       2
     ],
-    "originalUrl": "images/mia-playground-1.jpg"
+    "originalUrl": "images/mia-playground-1.jpg",
+    "focal_length": "50.0 mm"
   },
   {
     "id": 35,
@@ -770,7 +776,8 @@
     "category": [
       2
     ],
-    "originalUrl": "images/mia-playground-2.jpg"
+    "originalUrl": "images/mia-playground-2.jpg",
+    "focal_length": "50.0 mm"
   },
   {
     "id": 36,
@@ -792,51 +799,8 @@
     "category": [
       2
     ],
-    "originalUrl": "images/end-school-zone.jpg"
-  },
-  {
-    "id": 37,
-    "fullSizeUrl": "/images/fullsize-webp/swallow_1.webp",
-    "thumbnailUrl": "/images/thumbnails/swallow_1.webp",
-    "location": "Turning Point Park, NY",
-    "date": "June 27, 2026",
-    "caption": "",
-    "camera": "Canon EOS R50",
-    "lens": "RF-S55-210mm F5-7.1 IS STM",
-    "fstop": "ƒ/7.1",
-    "shutter": "1/1250",
-    "iso": 200,
-    "flash": "Off",
-    "width": 2738,
-    "height": 1825,
-    "orientation": "landscape",
-    "highlight": "n",
-    "category": [
-      1
-    ],
-    "originalUrl": "images/swallow_1.jpg"
-  },
-  {
-    "id": 38,
-    "fullSizeUrl": "/images/fullsize-webp/swallow_2.webp",
-    "thumbnailUrl": "/images/thumbnails/swallow_2.webp",
-    "location": "Turning Point Park, NY",
-    "date": "June 27, 2026",
-    "caption": "",
-    "camera": "Canon EOS R50",
-    "lens": "RF-S55-210mm F5-7.1 IS STM",
-    "fstop": "ƒ/8",
-    "shutter": "1/500",
-    "iso": 100,
-    "flash": "Off",
-    "width": 3082,
-    "height": 4623,
-    "orientation": "portrait",
-    "highlight": "n",
-    "category": [
-      1
-    ],
-    "originalUrl": "images/swallow_2.jpg"
+    "originalUrl": "images/end-school-zone.jpg",
+    "focal_length": "50.0 mm"
   },
   {
     "id": 39,
@@ -856,10 +820,10 @@
     "orientation": "portrait",
     "highlight": "n",
     "category": [
-      2,
-      3
+      1
     ],
-    "originalUrl": "images/walking_trail.jpg"
+    "originalUrl": "images/walking_trail.jpg",
+    "focal_length": "50.0 mm"
   },
   {
     "id": 40,
@@ -879,9 +843,10 @@
     "orientation": "portrait",
     "highlight": "n",
     "category": [
-      3
+      5
     ],
-    "originalUrl": "images/glen_waterfall.jpg"
+    "originalUrl": "images/glen_waterfall.jpg",
+    "focal_length": "50.0 mm"
   },
   {
     "id": 41,
@@ -901,10 +866,10 @@
     "orientation": "landscape",
     "highlight": "n",
     "category": [
-      2,
-      3
+      1
     ],
-    "originalUrl": "images/richie_glen.jpg"
+    "originalUrl": "images/richie_glen.jpg",
+    "focal_length": "50.0 mm"
   },
   {
     "id": 42,
@@ -924,9 +889,10 @@
     "orientation": "portrait",
     "highlight": "n",
     "category": [
-      3
+      5
     ],
-    "originalUrl": "images/waterfall_bridge.jpg"
+    "originalUrl": "images/waterfall_bridge.jpg",
+    "focal_length": "50.0 mm"
   },
   {
     "id": 43,
@@ -946,9 +912,10 @@
     "orientation": "portrait",
     "highlight": "y",
     "category": [
-      2
+      1
     ],
-    "originalUrl": "images/aidan-tree.jpg"
+    "originalUrl": "images/aidan-tree.jpg",
+    "focal_length": "50.0 mm"
   },
   {
     "id": 44,
@@ -968,9 +935,10 @@
     "orientation": "landscape",
     "highlight": "y",
     "category": [
-      2
+      1
     ],
-    "originalUrl": "images/zoe-tree.jpg"
+    "originalUrl": "images/zoe-tree.jpg",
+    "focal_length": "50.0 mm"
   },
   {
     "id": 45,
@@ -990,9 +958,10 @@
     "orientation": "portrait",
     "highlight": "n",
     "category": [
-      2
+      1
     ],
-    "originalUrl": "images/allison-stairs.jpg"
+    "originalUrl": "images/allison-stairs.jpg",
+    "focal_length": "50.0 mm"
   },
   {
     "id": 46,
@@ -1012,9 +981,10 @@
     "orientation": "portrait",
     "highlight": "n",
     "category": [
-      2
+      1
     ],
-    "originalUrl": "images/family-portrait.jpg"
+    "originalUrl": "images/family-portrait.jpg",
+    "focal_length": "50.0 mm"
   },
   {
     "id": 47,
@@ -1034,9 +1004,10 @@
     "orientation": "landscape",
     "highlight": "n",
     "category": [
-      2
+      1
     ],
-    "originalUrl": "images/lightpost.jpg"
+    "originalUrl": "images/lightpost.jpg",
+    "focal_length": "50.0 mm"
   },
   {
     "id": 48,
@@ -1056,9 +1027,10 @@
     "orientation": "landscape",
     "highlight": "n",
     "category": [
-      2
+      1
     ],
-    "originalUrl": "images/railing.jpg"
+    "originalUrl": "images/railing.jpg",
+    "focal_length": "50.0 mm"
   },
   {
     "id": 49,
@@ -1078,12 +1050,36 @@
     "orientation": "landscape",
     "highlight": "n",
     "category": [
-      2
+      1
     ],
-    "originalUrl": "images/tyler-cam.jpg"
+    "originalUrl": "images/tyler-cam.jpg",
+    "focal_length": "50.0 mm"
   },
   {
     "id": 50,
+    "originalUrl": "images/allison-wall.jpg",
+    "fullSizeUrl": "/images/fullsize-webp/allison-wall.webp",
+    "thumbnailUrl": "/images/thumbnails/allison-wall.webp",
+    "location": "Letchworth State Park",
+    "date": "Sep 12, 2026",
+    "caption": "",
+    "camera": "Canon EOS R50",
+    "focal_length": "50.0 mm",
+    "lens": "RF50mm F1.8 STM",
+    "fstop": "ƒ/2.2",
+    "shutter": "1/80",
+    "iso": 100,
+    "flash": "Off",
+    "width": 5387,
+    "height": 3591,
+    "orientation": "landscape",
+    "highlight": "n",
+    "category": [
+      1
+    ]
+  },
+  {
+    "id": 51,
     "fullSizeUrl": "/images/fullsize-webp/evan-amber-picnic-table.webp",
     "thumbnailUrl": "/images/thumbnails/evan-amber-picnic-table.webp",
     "location": "Mendon Ponds Park, NY",
@@ -1100,12 +1096,13 @@
     "orientation": "landscape",
     "highlight": "n",
     "category": [
-      2
+      3
     ],
-    "originalUrl": "images/evan-amber-picnic-table.jpg"
+    "originalUrl": "images/evan-amber-picnic-table.jpg",
+    "focal_length": "50.0 mm"
   },
   {
-    "id": 51,
+    "id": 52,
     "fullSizeUrl": "/images/fullsize-webp/evan-amber-posed.webp",
     "thumbnailUrl": "/images/thumbnails/evan-amber-posed.webp",
     "location": "Mendon Ponds Park, NY",
@@ -1122,12 +1119,13 @@
     "orientation": "portrait",
     "highlight": "y",
     "category": [
-      2
+      3
     ],
-    "originalUrl": "images/evan-amber-posed.jpg"
+    "originalUrl": "images/evan-amber-posed.jpg",
+    "focal_length": "50.0 mm"
   },
   {
-    "id": 52,
+    "id": 53,
     "fullSizeUrl": "/images/fullsize-webp/evan-amber-sitting-down.webp",
     "thumbnailUrl": "/images/thumbnails/evan-amber-sitting-down.webp",
     "location": "Mendon Ponds Park, NY",
@@ -1144,12 +1142,13 @@
     "orientation": "portrait",
     "highlight": "y",
     "category": [
-      2
+      3
     ],
-    "originalUrl": "images/evan-amber-sitting-down.jpg"
+    "originalUrl": "images/evan-amber-sitting-down.jpg",
+    "focal_length": "50.0 mm"
   },
   {
-    "id": 53,
+    "id": 54,
     "fullSizeUrl": "/images/fullsize-webp/evan-amber-picnic-2.webp",
     "thumbnailUrl": "/images/thumbnails/evan-amber-picnic-2.webp",
     "location": "Mendon Ponds Park, NY",
@@ -1166,12 +1165,13 @@
     "orientation": "portrait",
     "highlight": "y",
     "category": [
-      2
+      3
     ],
-    "originalUrl": "images/evan-amber-picnic-2.jpg"
+    "originalUrl": "images/evan-amber-picnic-2.jpg",
+    "focal_length": "50.0 mm"
   },
   {
-    "id": 54,
+    "id": 55,
     "fullSizeUrl": "/images/fullsize-webp/evan-amber-dance.webp",
     "thumbnailUrl": "/images/thumbnails/evan-amber-dance.webp",
     "location": "Mendon Ponds Park, NY",
@@ -1188,12 +1188,13 @@
     "orientation": "portrait",
     "highlight": "y",
     "category": [
-      2
+      3
     ],
-    "originalUrl": "images/evan-amber-dance.jpg"
+    "originalUrl": "images/evan-amber-dance.jpg",
+    "focal_length": ""
   },
   {
-    "id": 55,
+    "id": 56,
     "fullSizeUrl": "/images/fullsize-webp/evan-amber-laugh.webp",
     "thumbnailUrl": "/images/thumbnails/evan-amber-laugh.webp",
     "location": "Mendon Ponds Park, NY",
@@ -1210,12 +1211,13 @@
     "orientation": "landscape",
     "highlight": "y",
     "category": [
-      2
+      3
     ],
-    "originalUrl": "images/evan-amber-laugh.jpg"
+    "originalUrl": "images/evan-amber-laugh.jpg",
+    "focal_length": ""
   },
   {
-    "id": 56,
+    "id": 57,
     "fullSizeUrl": "/images/fullsize-webp/aidan-facing-resevoir.webp",
     "thumbnailUrl": "/images/thumbnails/aidan-facing-resevoir.webp",
     "location": "West Dover, VT",
@@ -1232,12 +1234,13 @@
     "orientation": "landscape",
     "highlight": "n",
     "category": [
-      2
+      1
     ],
-    "originalUrl": "images/aidan-facing-resevoir.jpg"
+    "originalUrl": "images/aidan-facing-resevoir.jpg",
+    "focal_length": "50.0 mm"
   },
   {
-    "id": 57,
+    "id": 58,
     "fullSizeUrl": "/images/fullsize-webp/allison-portrait.webp",
     "thumbnailUrl": "/images/thumbnails/allison-portrait.webp",
     "location": "West Dover, VT",
@@ -1254,12 +1257,13 @@
     "orientation": "portrait",
     "highlight": "y",
     "category": [
-      2
+      1
     ],
-    "originalUrl": "images/allison-portrait.jpg"
+    "originalUrl": "images/allison-portrait.jpg",
+    "focal_length": "50.0 mm"
   },
   {
-    "id": 58,
+    "id": 59,
     "fullSizeUrl": "/images/fullsize-webp/allison-river.webp",
     "thumbnailUrl": "/images/thumbnails/allison-river.webp",
     "location": "West Dover, VT",
@@ -1276,13 +1280,13 @@
     "orientation": "portrait",
     "highlight": "n",
     "category": [
-      2,
-      3
+      1
     ],
-    "originalUrl": "images/allison-river.jpg"
+    "originalUrl": "images/allison-river.jpg",
+    "focal_length": "50.0 mm"
   },
   {
-    "id": 59,
+    "id": 60,
     "fullSizeUrl": "/images/fullsize-webp/richie-backlit-sunset.webp",
     "thumbnailUrl": "/images/thumbnails/richie-backlit-sunset.webp",
     "location": "West Dover, VT",
@@ -1299,12 +1303,13 @@
     "orientation": "portrait",
     "highlight": "y",
     "category": [
-      2
+      1
     ],
-    "originalUrl": "images/richie-backlit-sunset.jpg"
+    "originalUrl": "images/richie-backlit-sunset.jpg",
+    "focal_length": "50.0 mm"
   },
   {
-    "id": 60,
+    "id": 61,
     "fullSizeUrl": "/images/fullsize-webp/richie-resevoir.webp",
     "thumbnailUrl": "/images/thumbnails/richie-resevoir.webp",
     "location": "West Dover, VT",
@@ -1321,12 +1326,13 @@
     "orientation": "portrait",
     "highlight": "y",
     "category": [
-      2
+      1
     ],
-    "originalUrl": "images/richie-resevoir.jpg"
+    "originalUrl": "images/richie-resevoir.jpg",
+    "focal_length": "50.0 mm"
   },
   {
-    "id": 61,
+    "id": 62,
     "fullSizeUrl": "/images/fullsize-webp/sunset-trio.webp",
     "thumbnailUrl": "/images/thumbnails/sunset-trio.webp",
     "location": "West Dover, VT",
@@ -1341,14 +1347,61 @@
     "width": 5723,
     "height": 3815,
     "orientation": "landscape",
-    "highlight": "n",
+    "highlight": "y",
     "category": [
-      2
+      1
     ],
-    "originalUrl": "images/sunset-trio.jpg"
+    "originalUrl": "images/sunset-trio.jpg",
+    "focal_length": "50.0 mm"
   },
   {
-    "id": 62,
+    "id": 63,
+    "originalUrl": "images/aidan-backlit.jpg",
+    "fullSizeUrl": "/images/fullsize-webp/aidan-backlit.webp",
+    "thumbnailUrl": "/images/thumbnails/aidan-backlit.webp",
+    "location": "West Dover, VT",
+    "date": "Oct 24, 2026",
+    "caption": "",
+    "camera": "Canon EOS R50",
+    "focal_length": "50.0 mm",
+    "lens": "RF50mm F1.8 STM",
+    "fstop": "ƒ/4",
+    "shutter": "1/1000",
+    "iso": 200,
+    "flash": "Off",
+    "width": 3752,
+    "height": 5628,
+    "orientation": "portrait",
+    "highlight": "n",
+    "category": [
+      1
+    ]
+  },
+  {
+    "id": 64,
+    "originalUrl": "images/allison-rock.jpg",
+    "fullSizeUrl": "/images/fullsize-webp/allison-rock.webp",
+    "thumbnailUrl": "/images/thumbnails/allison-rock.webp",
+    "location": "West Dover, VT",
+    "date": "Oct 24, 2026",
+    "caption": "",
+    "camera": "Canon EOS R50",
+    "focal_length": "50.0 mm",
+    "lens": "RF50mm F1.8 STM",
+    "fstop": "ƒ/2.8",
+    "shutter": "1/160",
+    "iso": 200,
+    "flash": "Off",
+    "width": 3822,
+    "height": 5733,
+    "orientation": "portrait",
+    "highlight": "y",
+    "category": [
+      1
+    ]
+  },
+  {
+    "id": 65,
     "fullSizeUrl": "/images/fullsize-webp/orion.webp",
     "thumbnailUrl": "/images/thumbnails/orion.webp",
     "location": "West Dover, VT",
@@ -1365,12 +1418,13 @@
     "orientation": "portrait",
     "highlight": "n",
     "category": [
-      3
+      5
     ],
-    "originalUrl": "images/orion.jpg"
+    "originalUrl": "images/orion.jpg",
+    "focal_length": "50.0 mm"
   },
   {
-    "id": 63,
+    "id": 66,
     "fullSizeUrl": "/images/fullsize-webp/allison-grace.webp",
     "thumbnailUrl": "/images/thumbnails/allison-grace.webp",
     "location": "Rochester, NY",
@@ -1387,34 +1441,13 @@
     "orientation": "portrait",
     "highlight": "n",
     "category": [
-      2
+      4
     ],
-    "originalUrl": "images/allison-grace.jpg"
+    "originalUrl": "images/allison-grace.jpg",
+    "focal_length": "27.0 mm"
   },
   {
-    "id": 64,
-    "originalUrl": "images/glitter-tears-pink.jpg",
-    "fullSizeUrl": "/images/fullsize-webp/glitter-tears-pink.webp",
-    "thumbnailUrl": "/images/thumbnails/glitter-tears-pink.webp",
-    "location": "Rochester, NY",
-    "date": "Nov 12, 2026",
-    "caption": "",
-    "camera": "Canon EOS R50",
-    "lens": "RF50mm F1.8 STM",
-    "fstop": "ƒ/1.8",
-    "shutter": "1/15",
-    "iso": 1000,
-    "flash": "Off",
-    "width": 4842,
-    "height": 3228,
-    "orientation": "landscape",
-    "highlight": "n",
-    "category": [
-      2
-    ]
-  },
-  {
-    "id": 65,
+    "id": 67,
     "originalUrl": "images/isabel-best.jpg",
     "fullSizeUrl": "/images/fullsize-webp/isabel-best.webp",
     "thumbnailUrl": "/images/thumbnails/isabel-best.webp",
@@ -1432,11 +1465,12 @@
     "orientation": "portrait",
     "highlight": "y",
     "category": [
-      2
-    ]
+      4
+    ],
+    "focal_length": "50.0 mm"
   },
   {
-    "id": 66,
+    "id": 68,
     "originalUrl": "images/isabel-green-1.jpg",
     "fullSizeUrl": "/images/fullsize-webp/isabel-green-1.webp",
     "thumbnailUrl": "/images/thumbnails/isabel-green-1.webp",
@@ -1454,11 +1488,12 @@
     "orientation": "portrait",
     "highlight": "y",
     "category": [
-      2
-    ]
+      4
+    ],
+    "focal_length": "50.0 mm"
   },
   {
-    "id": 67,
+    "id": 69,
     "originalUrl": "images/isabel-green-2.jpg",
     "fullSizeUrl": "/images/fullsize-webp/isabel-green-2.webp",
     "thumbnailUrl": "/images/thumbnails/isabel-green-2.webp",
@@ -1476,11 +1511,12 @@
     "orientation": "landscape",
     "highlight": "n",
     "category": [
-      2
-    ]
+      4
+    ],
+    "focal_length": "50.0 mm"
   },
   {
-    "id": 68,
+    "id": 70,
     "originalUrl": "images/mae.jpg",
     "fullSizeUrl": "/images/fullsize-webp/mae.webp",
     "thumbnailUrl": "/images/thumbnails/mae.webp",
@@ -1498,11 +1534,12 @@
     "orientation": "portrait",
     "highlight": "y",
     "category": [
-      2
-    ]
+      4
+    ],
+    "focal_length": "50.0 mm"
   },
   {
-    "id": 69,
+    "id": 71,
     "originalUrl": "images/falling-glitter.jpg",
     "fullSizeUrl": "/images/fullsize-webp/falling-glitter.webp",
     "thumbnailUrl": "/images/thumbnails/falling-glitter.webp",
@@ -1520,11 +1557,12 @@
     "orientation": "landscape",
     "highlight": "n",
     "category": [
-      2
-    ]
+      4
+    ],
+    "focal_length": "50.0 mm"
   },
   {
-    "id": 70,
+    "id": 72,
     "originalUrl": "images/i-know-the-end.jpg",
     "fullSizeUrl": "/images/fullsize-webp/i-know-the-end.webp",
     "thumbnailUrl": "/images/thumbnails/i-know-the-end.webp",
@@ -1542,11 +1580,12 @@
     "orientation": "landscape",
     "highlight": "y",
     "category": [
-      2
-    ]
+      4
+    ],
+    "focal_length": "50.0 mm"
   },
   {
-    "id": 71,
+    "id": 73,
     "originalUrl": "images/moon.jpg",
     "fullSizeUrl": "/images/fullsize-webp/moon.webp",
     "thumbnailUrl": "/images/thumbnails/moon.webp",
@@ -1564,52 +1603,9 @@
     "orientation": "landscape",
     "highlight": "n",
     "category": [
-      2
-    ]
-  },
-  {
-    "id": 72,
-    "originalUrl": "images/aleck-graffiti.jpg",
-    "fullSizeUrl": "/images/fullsize-webp/aleck-graffiti.webp",
-    "thumbnailUrl": "/images/thumbnails/aleck-graffiti.webp",
-    "location": "Rochester, NY",
-    "date": "Dec 6, 2026",
-    "caption": "",
-    "camera": "Canon EOS R50",
-    "lens": "RF28-70mm F2.8 IS STM",
-    "fstop": "ƒ/2.8",
-    "shutter": "1/20",
-    "iso": 400,
-    "flash": "Off",
-    "width": 6000,
-    "height": 4000,
-    "orientation": "landscape",
-    "highlight": "n",
-    "category": [
-      2
-    ]
-  },
-  {
-    "id": 73,
-    "originalUrl": "images/aleck-isabel-fence.jpg",
-    "fullSizeUrl": "/images/fullsize-webp/aleck-isabel-fence.webp",
-    "thumbnailUrl": "/images/thumbnails/aleck-isabel-fence.webp",
-    "location": "Rochester, NY",
-    "date": "Dec 6, 2026",
-    "caption": "",
-    "camera": "Canon EOS R50",
-    "lens": "RF28-70mm F2.8 IS STM",
-    "fstop": "ƒ/2.8",
-    "shutter": "1/60",
-    "iso": 800,
-    "flash": "Off",
-    "width": 3359,
-    "height": 4479,
-    "orientation": "portrait",
-    "highlight": "n",
-    "category": [
-      2
-    ]
+      4
+    ],
+    "focal_length": "50.0 mm"
   },
   {
     "id": 74,
@@ -1630,8 +1626,9 @@
     "orientation": "landscape",
     "highlight": "n",
     "category": [
-      2
-    ]
+      4
+    ],
+    "focal_length": "28.0 mm"
   },
   {
     "id": 75,
@@ -1652,8 +1649,9 @@
     "orientation": "landscape",
     "highlight": "n",
     "category": [
-      2
-    ]
+      4
+    ],
+    "focal_length": "28.0 mm"
   },
   {
     "id": 76,
@@ -1672,10 +1670,11 @@
     "width": 2630,
     "height": 3945,
     "orientation": "portrait",
-    "highlight": "n",
+    "highlight": "y",
     "category": [
-      2
-    ]
+      4
+    ],
+    "focal_length": "35.0 mm"
   },
   {
     "id": 77,
@@ -1696,8 +1695,9 @@
     "orientation": "portrait",
     "highlight": "n",
     "category": [
-      2
-    ]
+      4
+    ],
+    "focal_length": "32.0 mm"
   },
   {
     "id": 78,
@@ -1718,8 +1718,9 @@
     "orientation": "landscape",
     "highlight": "n",
     "category": [
-      2
-    ]
+      4
+    ],
+    "focal_length": "37.0 mm"
   },
   {
     "id": 79,
@@ -1740,8 +1741,9 @@
     "orientation": "landscape",
     "highlight": "y",
     "category": [
-      2
-    ]
+      4
+    ],
+    "focal_length": "28.0 mm"
   },
   {
     "id": 80,
@@ -1762,7 +1764,8 @@
     "orientation": "portrait",
     "highlight": "y",
     "category": [
-      2
-    ]
+      4
+    ],
+    "focal_length": "39.0 mm"
   }
 ]

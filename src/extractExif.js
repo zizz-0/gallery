@@ -99,7 +99,7 @@ function formatExifDate(dateInput) {
     let location = await userInput(`Enter location for ${file}: `);
     let caption = await userInput(`Enter caption for ${file}: `);
     let highlight = await userInput(`Highlight ${file}? (y/n): `);
-    let categoryInput = await userInput(`Category for ${file}? 1: animals 2: people 3: nature (for multiple, add a space between each number): `);
+    let categoryInput = await userInput(`Category for ${file}? 1: lifestyle portraits 2: seniors 3: couples 4: creative shoots 5: nature (for multiple, add a space between each number): `);
 
     let category = categoryInput
       .split(/\s+/)
