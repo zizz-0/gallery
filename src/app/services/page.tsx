@@ -14,28 +14,28 @@ const packages = [
     services: ["1 hour", "1-2 locations", "20+ photos"],
     price: "$220",
     image: "/images/fullsize-webp/isabel-backlit.webp",
-    imageAlt: "Senior portrait in a leafy outdoor setting",
+    imageAlt: "Backlit portrait",
   },
   {
     title: "RIT Senior Discount",
     services: ["1 hour", "RIT campus locations", "20+ photos"],
     price: "$180",
     image: "/images/fullsize-webp/evan-amber1.webp",
-    imageAlt: "Senior celebrating graduation outdoors",
+    imageAlt: "RIT seniors",
   },
   {
     title: "Couples Mini",
     services: ["30 minutes", "1 location", "10+ photos"],
     price: "$120",
     image: "/images/fullsize-webp/evan-amber-laugh.webp",
-    imageAlt: "Couple sitting together outdoors",
+    imageAlt: "Couple laughing",
   },
   {
     title: "Couples Full",
     services: ["1 hour", "1-2 locations", "20+ photos"],
     price: "$260",
     image: "/images/fullsize-webp/prom-cropped-date.webp",
-    imageAlt: "Couple dressed for prom",
+    imageAlt: "Cropped in prom couple",
   },
 ];
 
