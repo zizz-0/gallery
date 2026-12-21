@@ -57,12 +57,12 @@ export default function RootLayout({
               973.479.9892
             </a>
             <a
-              href="https://www.instagram.com/zzizz.zip/"
+              href="https://www.instagram.com/zzizz.jpg/"
               target="_blank"
               rel="noopener noreferrer"
               className="underline transition-colors hover:text-neutral-950"
             >
-              Instagram: @zzizz.zip
+              Instagram: @zzizz.jpg
             </a>
           </div>
         </footer>
