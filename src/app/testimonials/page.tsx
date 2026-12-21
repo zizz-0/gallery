@@ -8,7 +8,7 @@ const testimonials = [
     name: "Aidan",
     image: "/images/fullsize-webp/aidan-facing-resevoir.webp",
     quote:
-      "Zoe was phenomenal. Our sundown shoot felt like it went by in the blink of an eye, but the photos they captured are incredible. The day-of, we talked through the general vision we had in mind, and Zoe took it from there, guiding us into poses and capturing what are still my favorite photos of myself. I truly cannot recommend a better photographer. If you have a specific concept, want to experiment with color or light, or just want someone who knows how to catch the right moment, you're in great hands with Zoe. ",
+      "Zoe was phenomenal. Our sundown shoot felt like it went by in the blink of an eye, but the photos they captured are incredible. The day-of, we talked through the general vision we had in mind, and Zoe took it from there, guiding us into poses and capturing what are still my favorite photos of myself. I truly cannot recommend a better photographer. If you have a specific concept, want to experiment with color or light, or just want someone who knows how to catch the right moment, you're in great hands with Zoe.",
   },
   {
     name: "Evan",

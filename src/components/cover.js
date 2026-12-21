@@ -2,7 +2,7 @@ export default function Cover({
   imageSrc = "/secondary-images/IMG_8179.webp",
   mobileImageSrc = "/secondary-images/IMG_7593.webp",
   title = "Rochester, NY",
-  subtitle = "Portrait & Nature Photographer",
+  subtitle = "Portrait & Couples Photographer",
 }) {
   return (
     <section className="relative min-h-[100vh] w-full overflow-hidden">

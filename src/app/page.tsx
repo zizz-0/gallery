@@ -14,7 +14,7 @@ export default function Home() {
       <section aria-label="Explore" className="bg-white px-5 py-16 sm:px-8 md:py-24">
         <div className="mx-auto grid max-w-[1400px] grid-cols-1 gap-3 md:grid-cols-3">
           {[
-            { title: "Inquiries", href: "/inquiries" },
+            { title: "Services", href: "/services" },
             { title: "Gallery", href: "/gallery" },
             { title: "About Me", href: "/about-me" },
           ].map((item, index) => (

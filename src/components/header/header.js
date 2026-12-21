@@ -107,7 +107,7 @@ export default function Header({ title, overlay = false, light = false }) {
         <a onClick={() => setMenuOpen(false)} className="cursor-pointer text-2xl font-light uppercase tracking-[0.12em] transition-colors hover:text-neutral-400" href="/about-me">About</a>
         <a onClick={() => setMenuOpen(false)} className="cursor-pointer text-2xl font-light uppercase tracking-[0.12em] transition-colors hover:text-neutral-400" href="/gallery">Gallery</a>
         <a onClick={() => setMenuOpen(false)} className="cursor-pointer text-2xl font-light uppercase tracking-[0.12em] transition-colors hover:text-neutral-400" href="/testimonials">Testimonials</a>
-        <a onClick={() => setMenuOpen(false)} className="cursor-pointer text-2xl font-light uppercase tracking-[0.12em] transition-colors hover:text-neutral-400" href="/inquiries">Inquiries</a>
+        <a onClick={() => setMenuOpen(false)} className="cursor-pointer text-2xl font-light uppercase tracking-[0.12em] transition-colors hover:text-neutral-400" href="/services">Services</a>
         <div className="mt-2 flex items-center gap-8">
           <a
             aria-label="Instagram"
@@ -121,7 +121,7 @@ export default function Header({ title, overlay = false, light = false }) {
           <a
             aria-label="Email"
             onClick={() => setMenuOpen(false)}
-            href="mailto:rizzo.zoej@gmail.com"
+            href="mailto:zoerizzo.photography@gmail.com"
           >
             <EmailIcon />
           </a>
@@ -164,7 +164,7 @@ export default function Header({ title, overlay = false, light = false }) {
         <div className="order-3 flex w-full items-center justify-end gap-4 text-xs uppercase tracking-[0.12em] sm:gap-6 sm:text-sm">
           <nav aria-label="More navigation" className="flex flex-1 items-center justify-evenly">
             <a className="transition-opacity hover:opacity-70" href="/testimonials">Testimonials</a>
-            <a className="transition-opacity hover:opacity-70" href="/inquiries">Inquiries</a>
+            <a className="transition-opacity hover:opacity-70" href="/services">Services</a>
           </nav>
           <div className="flex items-center gap-4 sm:gap-5">
             <a

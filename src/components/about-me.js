@@ -22,7 +22,7 @@ export default function AboutMe() {
           Hello, I&apos;m Zoe!
         </h2>
         <p className="mb-4 text-[0.95rem] leading-relaxed text-neutral-700 sm:text-base">
-          I am a portrait and nature photographer primarily based in Rochester,
+          I am a portrait and couples photographer based in Rochester,
           NY, although I am in northern NJ for parts of the year.
         </p>
         <p className="text-[0.95rem] leading-relaxed text-neutral-700 sm:text-base">
